@@ -100,8 +100,8 @@ def centerline(scene,support):
         scene.ngeom += 1
 
 
-def render(kind,seed,candidate,candidate_name,emit):
-    tracks = [Track(kind,seed,POLICY_PATH),Track(kind,seed,candidate)]
+def render(kind,seed,candidate,candidate_name,emit,baseline=POLICY_PATH,baseline_name=None):
+    tracks = [Track(kind,seed,baseline),Track(kind,seed,candidate)]
     _,_,support,geometry,_ = surface(kind,seed)
     if kind == "stairs":
         description = label("连续台阶","Three-step staircase")
@@ -109,7 +109,7 @@ def render(kind,seed,candidate,candidate_name,emit):
     else:
         description = label("横坡","Cross slope")
         detail = f'{geometry["slope_deg"]:+.1f}°'
-    titles = ["Holosoma  /  "+label("原始步态","original"),candidate_name]
+    titles = [baseline_name or "Holosoma  /  "+label("原始步态","original"),candidate_name]
     camera = mujoco.MjvCamera()
     camera.azimuth, camera.elevation = 116.,-21.
     opts = mujoco.MjvOption()
@@ -162,6 +162,8 @@ def render(kind,seed,candidate,candidate_name,emit):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--candidate",type=Path,required=True,help="Candidate controller JSON or ONNX")
+    parser.add_argument("--baseline",type=Path,default=POLICY_PATH,help="Controller on the left")
+    parser.add_argument("--baseline-label",help="Human-readable name for the left panel")
     parser.add_argument("--label",default=None,help="Human-readable name for the right panel")
     parser.add_argument("--seed",type=int,default=103)
     parser.add_argument("--cases",nargs="+",choices=("cross_slope","stairs"),default=("cross_slope","stairs"))
@@ -171,7 +173,8 @@ def main():
         parser.error("--out must be an MP4 file")
     with writer(args.out) as emit:
         for kind in args.cases:
-            render(kind,args.seed,args.candidate,args.label or args.candidate.stem,emit)
+            render(kind,args.seed,args.candidate,args.label or args.candidate.stem,emit,
+                   args.baseline,args.baseline_label)
     print(args.out,flush=True)
 
 

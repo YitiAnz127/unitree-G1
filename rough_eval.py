@@ -151,8 +151,9 @@ def run(job, sim_factory=None, *, on_frame=None):
 
 
 def main():
+    from evaluate import DEFAULT_GAIT
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--gait",type=Path,required=True)
+    p.add_argument("--gait",type=Path,default=DEFAULT_GAIT)
     p.add_argument("--out",type=Path,required=True)
     p.add_argument("--workers",type=int,default=4)
     p.add_argument("--cases",choices=CASES,nargs="+",default=CASES)

@@ -1,0 +1,226 @@
+{
+  "format": "g1-supervised-datasets-v3",
+  "numpy_version": "1.26.4",
+  "mujoco_version": "3.3.7",
+  "shard_limit_bytes": 49000000,
+  "layout_offsets": "Half-open, local to each NPZ. Manifest row/layout ranges are half-open within the split.",
+  "loading": "np.load(path, allow_pickle=False); x and y are aligned along axis 0. Iterate shards in manifest order.",
+  "provenance": "Regenerated using recorded collection inputs and verified against logged counts/statistics. Original per-row arrays or checksums were not saved by training, so bitwise identity to original arrays was not tested.",
+  "perception": {
+    "source_report": "perception/perception_metrics.json",
+    "source_report_sha256": "585eb277b26e4e566f76db6cd7fc17234f6912b2c0e01ad852893e4d57349d53",
+    "collector": "train_perception.sample_data",
+    "x_columns": [
+      "horizontal_low_m",
+      "horizontal_high_m",
+      "near_equivalent_vertical_m",
+      "middle_equivalent_vertical_m",
+      "far_equivalent_vertical_m"
+    ],
+    "y_columns": [
+      "obstacle_within_threshold",
+      "unsupported_or_drop"
+    ],
+    "y_values": [
+      0,
+      1
+    ],
+    "horizontal_heights_m": [
+      0.3,
+      0.7
+    ],
+    "downward_probe_distances_m": [
+      0.45,
+      0.95,
+      1.55
+    ],
+    "nominal_chest_m": 1.0,
+    "sector_angles_deg": [
+      -90.0,
+      -80.0,
+      -70.0,
+      -59.99999999999999,
+      -50.0,
+      -40.0,
+      -29.999999999999996,
+      -20.0,
+      -10.0,
+      0.0,
+      10.0,
+      20.0,
+      29.999999999999996,
+      40.0,
+      50.0,
+      59.99999999999999,
+      70.0,
+      80.0,
+      90.0
+    ],
+    "row_order": "scene index, view index, sector index; sector varies fastest",
+    "rng": "One NumPy generator per split. Layouts use successive draws, not independent layout seeds.",
+    "validation_count_source": "Recorded validation_scenes * views_per_scene * sector_count",
+    "checks": "Recorded split seeds, scene/view counts, training-sector total, generated per-layout terrain order, row counts and binary labels.",
+    "train": {
+      "rows": 364800,
+      "layouts": 600,
+      "features": [
+        5
+      ],
+      "label_shape": [
+        2
+      ],
+      "x_dtype": "float32",
+      "y_dtype": "uint8",
+      "shards": [
+        {
+          "file": "perception-train-000.npz",
+          "bytes": 4555807,
+          "sha256": "7dfb9e3f5f1b44f641e946ad4acf88ce610ea354f9523888f5e6a3af66f8b1b6",
+          "rows": [
+            0,
+            364800
+          ],
+          "layouts": [
+            0,
+            600
+          ]
+        }
+      ],
+      "split_rng_seed": 31021,
+      "views_per_layout": 32,
+      "sectors_per_view": 19,
+      "views": 19200
+    },
+    "validation": {
+      "rows": 72960,
+      "layouts": 120,
+      "features": [
+        5
+      ],
+      "label_shape": [
+        2
+      ],
+      "x_dtype": "float32",
+      "y_dtype": "uint8",
+      "shards": [
+        {
+          "file": "perception-validation-000.npz",
+          "bytes": 909987,
+          "sha256": "db5544e2d740c2a7ae4d98eed85ec2dfbabcbc07ae18a5ce499ddfcfe8a2fefe",
+          "rows": [
+            0,
+            72960
+          ],
+          "layouts": [
+            0,
+            120
+          ]
+        }
+      ],
+      "split_rng_seed": 61808,
+      "views_per_layout": 32,
+      "sectors_per_view": 19,
+      "views": 3840
+    }
+  },
+  "proprio": {
+    "source_report": "proprio/training.json",
+    "source_report_sha256": "97e1995edcb4b852f9e46926536ed581737e0d32f83f18db55dd4d2669699a68",
+    "source_actor": "fastsac_g1_29dof.onnx",
+    "source_actor_sha256": "8346fd90778439395922a8c7256f24125ae84b8dea949128bac9e23c02bc7717",
+    "protocol": "expanded",
+    "collector": "train_proprio_slope.collect",
+    "observation_indices": [
+      29,
+      30,
+      31,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      95,
+      96,
+      97
+    ],
+    "x_columns": "Unstandardized values selected from the 100-dimensional Holosoma actor input: body angular velocity, leg position offsets, leg velocities, projected gravity. The actor observation already applies Holosoma term scaling.",
+    "y": "Signed cross-slope angle in the current body frame (radians), before target normalization.",
+    "row_order": "Recorded layout order then sample time within the rollout; initial and invalid-support samples skipped by the original collector.",
+    "checks": "Source actor hash, ordered seeds, terrain names and row counts for every episode, split totals and feature indices. Training feature mean/std and mean target, validation cross-slope row count.",
+    "train_statistics_max_abs_error": {
+      "feature_mean": 0.0,
+      "feature_std": 0.0,
+      "target_mean": 0.0
+    },
+    "train": {
+      "rows": 54122,
+      "layouts": 432,
+      "features": [
+        30
+      ],
+      "label_shape": [],
+      "x_dtype": "float32",
+      "y_dtype": "float32",
+      "shards": [
+        {
+          "file": "proprio-train-000.npz",
+          "bytes": 6234488,
+          "sha256": "23bc040ded876da0b2b4ee54e16a504aeff0853b479b1bb6db04d07c5492ec74",
+          "rows": [
+            0,
+            54122
+          ],
+          "layouts": [
+            0,
+            432
+          ]
+        }
+      ]
+    },
+    "validation": {
+      "rows": 11721,
+      "layouts": 96,
+      "features": [
+        30
+      ],
+      "label_shape": [],
+      "x_dtype": "float32",
+      "y_dtype": "float32",
+      "shards": [
+        {
+          "file": "proprio-validation-000.npz",
+          "bytes": 1351455,
+          "sha256": "c237bc1d4d3b9e6f5e35caf30649b8558ab71c90fa265b1bd0b13353427c7987",
+          "rows": [
+            0,
+            11721
+          ],
+          "layouts": [
+            0,
+            96
+          ]
+        }
+      ]
+    },
+    "original_training_report_sha256": "1854ac0691f21a735500e7e0adcce618ccaa6eeb0e806e2bfe50fce7fdd07e07"
+  }
+}

@@ -3,7 +3,6 @@ import argparse
 import json
 from pathlib import Path
 
-import numpy as np
 import torch
 from torch.nn import functional as F
 
@@ -30,6 +29,7 @@ def main():
             logits=model.logits(rays)
             bce=float(F.binary_cross_entropy_with_logits(logits,labels))
         rows.append({"weight":str(path),"bce":bce,"metrics":evaluate(model,data,"cpu")})
+    a.out.parent.mkdir(parents=True,exist_ok=True)
     a.out.write_text(json.dumps({"seed":a.seed,"scenes":a.scenes,"views":a.views,
                                  "sectors":len(rays),"models":rows},indent=2),encoding="utf8")
     print([(r["weight"],r["bce"]) for r in rows])

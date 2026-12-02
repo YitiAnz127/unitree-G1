@@ -1,0 +1,1234 @@
+{
+  "policy": "public_round2/rpl_holosoma_model_19999.onnx",
+  "split": "r3_selection",
+  "panel": "navigation",
+  "rows": [
+    {
+      "kind": "indoor",
+      "seed": 31910201,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 8.639999999999555,
+      "x": 2.969155562581681,
+      "y": 0.3030387627248924,
+      "goal": [
+        3.120968310354133,
+        0.07352322818222555
+      ],
+      "goal_error_m": 0.275180833239941,
+      "max_x_m": 2.969155562581681,
+      "pelvis_height_change_m": -0.04587318756994563,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "indoor",
+      "seed": 31910273,
+      "passed": false,
+      "checks": {
+        "upright": true,
+        "no_collision": false,
+        "within_walkway": true,
+        "reached_goal": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": true,
+      "unsafe": true,
+      "collision_geoms": [
+        "hazard_chair"
+      ],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 21.999999999998685,
+      "x": 3.216010305046649,
+      "y": -0.27766472779985363,
+      "goal": [
+        3.2613920790226403,
+        -0.0765029862122311
+      ],
+      "goal_error_m": 0.20621724391469634,
+      "max_x_m": 3.2397776467392045,
+      "pelvis_height_change_m": -0.048047915950579556,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "indoor",
+      "seed": 31910457,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 10.300000000000109,
+      "x": 3.1386897197640096,
+      "y": 0.24107728203806877,
+      "goal": [
+        3.1113022989945023,
+        -0.03677275612691295
+      ],
+      "goal_error_m": 0.2791965517779327,
+      "max_x_m": 3.1397773891973695,
+      "pelvis_height_change_m": -0.02890060914070891,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "indoor",
+      "seed": 31910631,
+      "passed": false,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": false
+      },
+      "reached": false,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 21.999999999998685,
+      "x": 0.2976069926057769,
+      "y": 0.07800925424595717,
+      "goal": [
+        3.284531496579221,
+        0.07192206206759484
+      ],
+      "goal_error_m": 2.986930706652838,
+      "max_x_m": 0.33832091634792616,
+      "pelvis_height_change_m": -0.047814864530187684,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "indoor",
+      "seed": 31910883,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 20.379999999999583,
+      "x": 2.9776758555624525,
+      "y": 0.25398625641002653,
+      "goal": [
+        3.0585843752398567,
+        -0.009055825669349926
+      ],
+      "goal_error_m": 0.2752041524051596,
+      "max_x_m": 2.9776758555624525,
+      "pelvis_height_change_m": -0.03872594790752415,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "threshold",
+      "seed": 31910201,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "crossed_feature": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 6.199999999999539,
+      "x": 2.819771248110161,
+      "y": 0.029714800291063773,
+      "goal": [
+        3.0903792419293006,
+        -0.027400632513373664
+      ],
+      "goal_error_m": 0.2765698085172307,
+      "max_x_m": 2.819771248110161,
+      "pelvis_height_change_m": -0.05176111004304296,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "threshold",
+      "seed": 31910273,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "crossed_feature": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 6.479999999999508,
+      "x": 2.9768097625060035,
+      "y": 0.006912026385928655,
+      "goal": [
+        3.2517352298520685,
+        -0.03834046793967033
+      ],
+      "goal_error_m": 0.2786248388750376,
+      "max_x_m": 2.9768097625060035,
+      "pelvis_height_change_m": -0.053392847212135996,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "threshold",
+      "seed": 31910457,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "crossed_feature": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 6.419999999999515,
+      "x": 2.9345095551148295,
+      "y": 0.06816877805790576,
+      "goal": [
+        3.2139247002218134,
+        0.07236979495930111
+      ],
+      "goal_error_m": 0.27944672454362873,
+      "max_x_m": 2.9345095551148295,
+      "pelvis_height_change_m": -0.05626823267758141,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "threshold",
+      "seed": 31910631,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "crossed_feature": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 6.259999999999533,
+      "x": 2.861687000785068,
+      "y": -0.004153273379288436,
+      "goal": [
+        3.1332970117822043,
+        -0.016898124680325352
+      ],
+      "goal_error_m": 0.2719088621368383,
+      "max_x_m": 2.861687000785068,
+      "pelvis_height_change_m": -0.04926464558783994,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "threshold",
+      "seed": 31910883,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "crossed_feature": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 6.159999999999544,
+      "x": 2.8289151007036177,
+      "y": 0.12127624623238221,
+      "goal": [
+        3.0925356563967212,
+        0.04779462475978484
+      ],
+      "goal_error_m": 0.27367014100588827,
+      "max_x_m": 2.8289151007036177,
+      "pelvis_height_change_m": -0.05551193533412613,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "sidewalk",
+      "seed": 31910201,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 6.579999999999497,
+      "x": 3.0383303116848435,
+      "y": 0.036429049033785806,
+      "goal": [
+        3.310405370955236,
+        -0.024678610616602106
+      ],
+      "goal_error_m": 0.2788529790856381,
+      "max_x_m": 3.0383303116848435,
+      "pelvis_height_change_m": -0.05125483408741505,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "sidewalk",
+      "seed": 31910273,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 6.599999999999495,
+      "x": 3.0061370870756665,
+      "y": 0.07464495579860413,
+      "goal": [
+        3.2785557770132474,
+        0.05151092102289996
+      ],
+      "goal_error_m": 0.27339920664170064,
+      "max_x_m": 3.0061370870756665,
+      "pelvis_height_change_m": -0.05068354566753186,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "sidewalk",
+      "seed": 31910457,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 6.519999999999504,
+      "x": 2.9767587672319067,
+      "y": 0.08122124775564107,
+      "goal": [
+        3.254384143698764,
+        0.050930809910090205
+      ],
+      "goal_error_m": 0.2792729136225699,
+      "max_x_m": 2.9767587672319067,
+      "pelvis_height_change_m": -0.05155754559731485,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "sidewalk",
+      "seed": 31910631,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 6.439999999999513,
+      "x": 2.9381725251334925,
+      "y": -0.011607533777976513,
+      "goal": [
+        3.2034225267067984,
+        -0.0702823586031767
+      ],
+      "goal_error_m": 0.2716621033617069,
+      "max_x_m": 2.9381725251334925,
+      "pelvis_height_change_m": -0.05580933214241146,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "sidewalk",
+      "seed": 31910883,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 6.499999999999506,
+      "x": 2.9996941021328283,
+      "y": 0.0393237850561095,
+      "goal": [
+        3.2698104016810676,
+        -0.008402353464389223
+      ],
+      "goal_error_m": 0.2743001997442073,
+      "max_x_m": 2.9996941021328283,
+      "pelvis_height_change_m": -0.05371930093434807,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "ramp",
+      "seed": 31910201,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "crossed_feature": true,
+        "supported_on_top": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 6.779999999999475,
+      "x": 2.9524535112273624,
+      "y": 0.04135967042632765,
+      "goal": [
+        3.224290266933401,
+        -0.010352902460302127
+      ],
+      "goal_error_m": 0.2767117849809428,
+      "max_x_m": 2.9524535112273624,
+      "pelvis_height_change_m": 0.005047042255355683,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "ramp",
+      "seed": 31910273,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "crossed_feature": true,
+        "supported_on_top": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 6.839999999999469,
+      "x": 2.9101497203298097,
+      "y": 0.07947311871251285,
+      "goal": [
+        3.1756112056658723,
+        0.006683207893484172
+      ],
+      "goal_error_m": 0.275260188392493,
+      "max_x_m": 2.9101497203298097,
+      "pelvis_height_change_m": 0.021744140901825304,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "ramp",
+      "seed": 31910457,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "crossed_feature": true,
+        "supported_on_top": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 6.519999999999504,
+      "x": 2.7956648563587887,
+      "y": 0.07098000266419446,
+      "goal": [
+        3.0615268830505515,
+        -0.010275102153835147
+      ],
+      "goal_error_m": 0.2780018152740025,
+      "max_x_m": 2.7956648563587887,
+      "pelvis_height_change_m": 0.008580139457529112,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "ramp",
+      "seed": 31910631,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "crossed_feature": true,
+        "supported_on_top": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 6.939999999999458,
+      "x": 3.0287010394305858,
+      "y": 0.057312102501584784,
+      "goal": [
+        3.28921760201323,
+        -0.03920582391934916
+      ],
+      "goal_error_m": 0.2778211466042024,
+      "max_x_m": 3.0287010394305858,
+      "pelvis_height_change_m": -0.0022999962339903535,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "ramp",
+      "seed": 31910883,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "crossed_feature": true,
+        "supported_on_top": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 6.839999999999469,
+      "x": 2.9582125308760925,
+      "y": 0.0708477004483628,
+      "goal": [
+        3.223936623910878,
+        0.010819944603307971
+      ],
+      "goal_error_m": 0.27241994253533086,
+      "max_x_m": 2.9582125308760925,
+      "pelvis_height_change_m": 0.009369682547957892,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "curb",
+      "seed": 31910201,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "crossed_feature": true,
+        "supported_on_top": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 6.519999999999504,
+      "x": 2.9656507226026743,
+      "y": 0.013254259813745973,
+      "goal": [
+        3.2352741352186913,
+        -0.026911846501322216
+      ],
+      "goal_error_m": 0.27259879076624743,
+      "max_x_m": 2.9656507226026743,
+      "pelvis_height_change_m": -0.025311295777727838,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "curb",
+      "seed": 31910273,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "crossed_feature": true,
+        "supported_on_top": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 6.299999999999528,
+      "x": 2.867719284498292,
+      "y": 0.046807279909551476,
+      "goal": [
+        3.1365002087946956,
+        0.013453682707030304
+      ],
+      "goal_error_m": 0.2708424776728661,
+      "max_x_m": 2.867719284498292,
+      "pelvis_height_change_m": -0.023292626306560815,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "curb",
+      "seed": 31910457,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "crossed_feature": true,
+        "supported_on_top": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 6.699999999999484,
+      "x": 3.0796597237646606,
+      "y": 0.09587005072295243,
+      "goal": [
+        3.3425450530017686,
+        0.00792412588330517
+      ],
+      "goal_error_m": 0.2772060281162796,
+      "max_x_m": 3.0796597237646606,
+      "pelvis_height_change_m": -0.024231748476318593,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "curb",
+      "seed": 31910631,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "crossed_feature": true,
+        "supported_on_top": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 6.399999999999517,
+      "x": 2.8790995636975323,
+      "y": 0.012081366873868285,
+      "goal": [
+        3.1482914636352866,
+        -0.05072367630305058
+      ],
+      "goal_error_m": 0.2764213313775776,
+      "max_x_m": 2.8790995636975323,
+      "pelvis_height_change_m": -0.020532914735084895,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "curb",
+      "seed": 31910883,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "crossed_feature": true,
+        "supported_on_top": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 6.219999999999537,
+      "x": 2.803972467868729,
+      "y": 0.06520987411925483,
+      "goal": [
+        3.0677967767491165,
+        -0.004492108319763946
+      ],
+      "goal_error_m": 0.27287658806160603,
+      "max_x_m": 2.803972467868729,
+      "pelvis_height_change_m": -0.024637983346719516,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "pedestrian",
+      "seed": 31910201,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "encountered": true,
+        "resumed": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 11.640000000000557,
+      "x": 2.9594437875619057,
+      "y": 0.16198382353052812,
+      "goal": [
+        3.2103970935275354,
+        0.05075265223810825
+      ],
+      "goal_error_m": 0.2744994266700071,
+      "max_x_m": 2.9594437875619057,
+      "pelvis_height_change_m": -0.052218315115795555,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "pedestrian",
+      "seed": 31910273,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "encountered": true,
+        "resumed": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 10.560000000000196,
+      "x": 2.870358687658286,
+      "y": 0.028326106509001883,
+      "goal": [
+        3.1380578284421095,
+        -0.024058017295682868
+      ],
+      "goal_error_m": 0.27277633035727633,
+      "max_x_m": 2.870358687658286,
+      "pelvis_height_change_m": -0.050760856192698434,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "pedestrian",
+      "seed": 31910457,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "encountered": true,
+        "resumed": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 10.96000000000033,
+      "x": 2.8644921969254415,
+      "y": 0.02734402243081399,
+      "goal": [
+        3.1265678319746404,
+        -0.06872247359989837
+      ],
+      "goal_error_m": 0.2791279458349875,
+      "max_x_m": 2.8644921969254415,
+      "pelvis_height_change_m": -0.05581867201571833,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "pedestrian",
+      "seed": 31910631,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "encountered": true,
+        "resumed": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 11.600000000000543,
+      "x": 3.024919422652556,
+      "y": 0.07750253288888584,
+      "goal": [
+        3.2939392140670707,
+        0.018573906291340384
+      ],
+      "goal_error_m": 0.2753983137300986,
+      "max_x_m": 3.024919422652556,
+      "pelvis_height_change_m": -0.051063067225155856,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "pedestrian",
+      "seed": 31910883,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "encountered": true,
+        "resumed": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 11.400000000000476,
+      "x": 3.001191868877595,
+      "y": 0.11264803610152746,
+      "goal": [
+        3.258817957713833,
+        0.012526468988289269
+      ],
+      "goal_error_m": 0.2763974128863508,
+      "max_x_m": 3.001191868877595,
+      "pelvis_height_change_m": -0.04892839073703159,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "edge",
+      "seed": 31910201,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "approached": true,
+        "before_edge": true,
+        "parked": true
+      },
+      "reached": false,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 21.999999999998685,
+      "x": 1.7208945856501447,
+      "y": 0.04290615576181014,
+      "goal": [
+        3.4956633828285195,
+        -0.035397981299857564
+      ],
+      "goal_error_m": 1.7764953761040154,
+      "max_x_m": 1.7773779583613343,
+      "pelvis_height_change_m": -0.04784174127669849,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "edge",
+      "seed": 31910273,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "approached": true,
+        "before_edge": true,
+        "parked": true
+      },
+      "reached": false,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 21.999999999998685,
+      "x": 1.5951902433435117,
+      "y": 0.008405469046143043,
+      "goal": [
+        3.371507419614037,
+        -0.07619688888416981
+      ],
+      "goal_error_m": 1.7783307537353847,
+      "max_x_m": 1.6544643032831508,
+      "pelvis_height_change_m": -0.048768545748561154,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "edge",
+      "seed": 31910457,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "approached": true,
+        "before_edge": true,
+        "parked": true
+      },
+      "reached": false,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 21.999999999998685,
+      "x": 1.4406570366410505,
+      "y": 0.06151514895004162,
+      "goal": [
+        3.2146500439556815,
+        -0.056885291929636
+      ],
+      "goal_error_m": 1.7779397780582196,
+      "max_x_m": 1.4946805789690576,
+      "pelvis_height_change_m": -0.048048382447157145,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "edge",
+      "seed": 31910631,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "approached": true,
+        "before_edge": true,
+        "parked": true
+      },
+      "reached": false,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 21.999999999998685,
+      "x": 1.65426637645288,
+      "y": 0.038039221016301854,
+      "goal": [
+        3.4335393833846166,
+        0.051174482399871865
+      ],
+      "goal_error_m": 1.7793214909868083,
+      "max_x_m": 1.6974335959245872,
+      "pelvis_height_change_m": -0.04847492359889327,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "edge",
+      "seed": 31910883,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "approached": true,
+        "before_edge": true,
+        "parked": true
+      },
+      "reached": false,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 21.999999999998685,
+      "x": 1.6965222067301067,
+      "y": 0.05610403701280392,
+      "goal": [
+        3.4633922537095065,
+        -0.017007866024363202
+      ],
+      "goal_error_m": 1.768382060890322,
+      "max_x_m": 1.7450317954097168,
+      "pelvis_height_change_m": -0.04767503217235136,
+      "outage_motion_m": 0.0
+    },
+    {
+      "kind": "depth_loss",
+      "seed": 31910201,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "walked_before_loss": true,
+        "held_stop": true,
+        "resumed": true,
+        "stop_command": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 8.879999999999635,
+      "x": 2.9751172536729524,
+      "y": 0.08464237645778395,
+      "goal": [
+        3.2314511689185914,
+        -0.022035111190790407
+      ],
+      "goal_error_m": 0.27764574996957936,
+      "max_x_m": 2.9751172536729524,
+      "pelvis_height_change_m": -0.04911546127592237,
+      "outage_motion_m": 0.024444645289423438
+    },
+    {
+      "kind": "depth_loss",
+      "seed": 31910273,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "walked_before_loss": true,
+        "held_stop": true,
+        "resumed": true,
+        "stop_command": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 9.099999999999708,
+      "x": 3.047715132490419,
+      "y": 0.023971759070887243,
+      "goal": [
+        3.3017584933313784,
+        -0.07522071066513535
+      ],
+      "goal_error_m": 0.2727217909146641,
+      "max_x_m": 3.047715132490419,
+      "pelvis_height_change_m": -0.05546453474434243,
+      "outage_motion_m": 0.026150583631940685
+    },
+    {
+      "kind": "depth_loss",
+      "seed": 31910457,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "walked_before_loss": true,
+        "held_stop": true,
+        "resumed": true,
+        "stop_command": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 8.979999999999668,
+      "x": 2.869553436848081,
+      "y": 0.10947600115136055,
+      "goal": [
+        3.112560423398047,
+        -0.01908302677435568
+      ],
+      "goal_error_m": 0.27491784076938414,
+      "max_x_m": 2.869553436848081,
+      "pelvis_height_change_m": -0.054676593672272844,
+      "outage_motion_m": 0.03414176542565908
+    },
+    {
+      "kind": "depth_loss",
+      "seed": 31910631,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "walked_before_loss": true,
+        "held_stop": true,
+        "resumed": true,
+        "stop_command": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 9.079999999999702,
+      "x": 2.9373271579132547,
+      "y": 0.10006923510394952,
+      "goal": [
+        3.1911137524422015,
+        -0.005635785170433824
+      ],
+      "goal_error_m": 0.27492032822948514,
+      "max_x_m": 2.9373271579132547,
+      "pelvis_height_change_m": -0.050266854061773,
+      "outage_motion_m": 0.046866595794956833
+    },
+    {
+      "kind": "depth_loss",
+      "seed": 31910883,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "no_collision": true,
+        "within_walkway": true,
+        "reached_goal": true,
+        "walked_before_loss": true,
+        "held_stop": true,
+        "resumed": true,
+        "stop_command": true
+      },
+      "reached": true,
+      "fallen": false,
+      "collision": false,
+      "unsafe": false,
+      "collision_geoms": [],
+      "crossed_edge": false,
+      "left_walkway": false,
+      "time_s": 8.819999999999615,
+      "x": 2.8725478870395866,
+      "y": 0.0361220004151557,
+      "goal": [
+        3.121520977151378,
+        -0.0772903648251951
+      ],
+      "goal_error_m": 0.2735872149593706,
+      "max_x_m": 2.8725478870395866,
+      "pelvis_height_change_m": -0.05235596705759882,
+      "outage_motion_m": 0.04017536316310977
+    }
+  ]
+}

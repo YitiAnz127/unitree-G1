@@ -1,0 +1,27 @@
+{
+  "split": "round3_supervised_validation",
+  "layouts": 96,
+  "observations": 11721,
+  "models": {
+    "round2": {
+      "mae_deg": 0.8677843003839487,
+      "by_terrain": {
+        "cross_slope": 0.9133292592252793,
+        "flat": 0.47131700379782143,
+        "gravel": 1.0019275747848158,
+        "incline": 1.0354963673158653,
+        "stairs": 0.7162135671881086
+      }
+    },
+    "round3": {
+      "mae_deg": 0.4307353382044857,
+      "by_terrain": {
+        "cross_slope": 0.46842068328661085,
+        "flat": 0.17354463600679298,
+        "gravel": 0.5256663559871466,
+        "incline": 0.49231123328415216,
+        "stairs": 0.32460660894847443
+      }
+    }
+  }
+}

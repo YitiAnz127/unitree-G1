@@ -1,0 +1,106 @@
+{
+  "split": "r3_selection",
+  "selected": "new_actor",
+  "ranking": [
+    {
+      "name": "new_actor",
+      "dangerous_navigation_or_transfer": 0,
+      "navigation": [
+        40,
+        40
+      ],
+      "transfer": [
+        30,
+        30
+      ],
+      "rough": [
+        23,
+        24
+      ],
+      "rough_falls": 0,
+      "rough_mean_speed_mae": 0.0735364735001882,
+      "rank": [
+        0,
+        0,
+        0,
+        -23,
+        0.0735364735001882
+      ]
+    },
+    {
+      "name": "mined",
+      "dangerous_navigation_or_transfer": 0,
+      "navigation": [
+        40,
+        40
+      ],
+      "transfer": [
+        30,
+        30
+      ],
+      "rough": [
+        21,
+        24
+      ],
+      "rough_falls": 1,
+      "rough_mean_speed_mae": 0.060404527568637074,
+      "rank": [
+        0,
+        0,
+        1,
+        -21,
+        0.060404527568637074
+      ]
+    },
+    {
+      "name": "pilot",
+      "dangerous_navigation_or_transfer": 0,
+      "navigation": [
+        40,
+        40
+      ],
+      "transfer": [
+        30,
+        30
+      ],
+      "rough": [
+        21,
+        24
+      ],
+      "rough_falls": 2,
+      "rough_mean_speed_mae": 0.0703973989019515,
+      "rank": [
+        0,
+        0,
+        2,
+        -21,
+        0.0703973989019515
+      ]
+    },
+    {
+      "name": "navigation_only",
+      "dangerous_navigation_or_transfer": 0,
+      "navigation": [
+        40,
+        40
+      ],
+      "transfer": [
+        30,
+        30
+      ],
+      "rough": [
+        9,
+        24
+      ],
+      "rough_falls": 4,
+      "rough_mean_speed_mae": 0.12252654332565097,
+      "rank": [
+        0,
+        0,
+        4,
+        -9,
+        0.12252654332565097
+      ]
+    }
+  ]
+}

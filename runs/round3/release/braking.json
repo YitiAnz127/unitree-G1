@@ -1,0 +1,31 @@
+{
+  "format": "holosoma_braking_v1",
+  "runtime_hz": 50,
+  "parameters": {
+    "pitch_speed": 0.4353214060701214,
+    "roll_speed": -0.029791308347620227,
+    "joint_damping": 0.5754374827338987,
+    "target_lead": 0.07884923181010367,
+    "step_down_time": -0.36,
+    "pitch_rate": -0.07876385034159422
+  },
+  "gait": "fastsac_g1_29dof.onnx",
+  "selection": {
+    "reference": {
+      "n": 8,
+      "falls": 0,
+      "passed": 8,
+      "mean_drift": 0.04159787980047333,
+      "max_drift": 0.052727753011809486,
+      "mean_excursion": 0.14992007356992465
+    },
+    "loaded_soft": {
+      "n": 8,
+      "falls": 0,
+      "passed": 8,
+      "mean_drift": 0.05432847444783523,
+      "max_drift": 0.0811280485118927,
+      "mean_excursion": 0.24491938617066245
+    }
+  }
+}

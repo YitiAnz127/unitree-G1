@@ -14,7 +14,7 @@ from pathlib import Path
 import mujoco
 import numpy as np
 
-from evaluate import DEFAULT_VISION, run_case
+from evaluate import DEFAULT_GAIT, DEFAULT_VISION, run_case
 from holosoma_baseline.g1_sim import G1Sim, POLICY_PATH
 
 
@@ -152,8 +152,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out",type=Path,required=True)
     parser.add_argument("--workers",type=int,default=4)
-    parser.add_argument("--vision",type=Path,default=DEFAULT_VISION)
-    parser.add_argument("--gait",type=Path,default=POLICY_PATH)
+    parser.add_argument("--vision",type=Path,help="Override the controller recipe's perception weights")
+    parser.add_argument("--gait",type=Path,default=DEFAULT_GAIT)
     parser.add_argument("--profiles",nargs="+",choices=PROFILES,default=tuple(PROFILES))
     parser.add_argument("--cases",nargs="+",choices=CASES,default=CASES)
     parser.add_argument("--seeds",nargs="+",type=int,default=SEEDS)

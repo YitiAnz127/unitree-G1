@@ -1,0 +1,228 @@
+{
+  "seed": 121212,
+  "scenes": 200,
+  "views": 32,
+  "sectors": 121600,
+  "models": [
+    {
+      "weight": "runs/vision01/perception.pt",
+      "bce": 0.005067280028015375,
+      "metrics": {
+        "obstacle": {
+          "all": {
+            "tp": 22715,
+            "tn": 98776,
+            "fp": 39,
+            "fn": 70,
+            "recall": 0.9969278033794163,
+            "specificity": 0.9996053230784799
+          },
+          "by_terrain": {
+            "flat": {
+              "tp": 5173,
+              "tn": 19127,
+              "fp": 6,
+              "fn": 14,
+              "recall": 0.9973009446693657,
+              "specificity": 0.9996864056865102
+            },
+            "slope": {
+              "tp": 4283,
+              "tn": 20023,
+              "fp": 4,
+              "fn": 10,
+              "recall": 0.9976706266014442,
+              "specificity": 0.9998002696359914
+            },
+            "curb": {
+              "tp": 5656,
+              "tn": 18638,
+              "fp": 9,
+              "fn": 17,
+              "recall": 0.9970033491979552,
+              "specificity": 0.9995173486351692
+            },
+            "drop": {
+              "tp": 3982,
+              "tn": 20303,
+              "fp": 13,
+              "fn": 22,
+              "recall": 0.9945054945054945,
+              "specificity": 0.9993601102579248
+            },
+            "void": {
+              "tp": 3621,
+              "tn": 20685,
+              "fp": 7,
+              "fn": 7,
+              "recall": 0.9980705622932745,
+              "specificity": 0.9996617050067659
+            }
+          }
+        },
+        "edge": {
+          "all": {
+            "tp": 13652,
+            "tn": 107719,
+            "fp": 168,
+            "fn": 61,
+            "recall": 0.9955516663020492,
+            "specificity": 0.9984428151677218
+          },
+          "by_terrain": {
+            "flat": {
+              "tp": 0,
+              "tn": 24320,
+              "fp": 0,
+              "fn": 0,
+              "recall": null,
+              "specificity": 1.0
+            },
+            "slope": {
+              "tp": 0,
+              "tn": 24275,
+              "fp": 45,
+              "fn": 0,
+              "recall": null,
+              "specificity": 0.9981496710526315
+            },
+            "curb": {
+              "tp": 0,
+              "tn": 24308,
+              "fp": 12,
+              "fn": 0,
+              "recall": null,
+              "specificity": 0.9995065789473684
+            },
+            "drop": {
+              "tp": 6432,
+              "tn": 17716,
+              "fp": 111,
+              "fn": 61,
+              "recall": 0.9906052672108424,
+              "specificity": 0.9937734896505301
+            },
+            "void": {
+              "tp": 7220,
+              "tn": 17100,
+              "fp": 0,
+              "fn": 0,
+              "recall": 1.0,
+              "specificity": 1.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "weight": "runs/round3/perception/perception.pt",
+      "bce": 0.002778480527922511,
+      "metrics": {
+        "obstacle": {
+          "all": {
+            "tp": 22761,
+            "tn": 98778,
+            "fp": 37,
+            "fn": 24,
+            "recall": 0.9989466754443713,
+            "specificity": 0.9996255629206092
+          },
+          "by_terrain": {
+            "flat": {
+              "tp": 5182,
+              "tn": 19127,
+              "fp": 6,
+              "fn": 5,
+              "recall": 0.9990360516676307,
+              "specificity": 0.9996864056865102
+            },
+            "slope": {
+              "tp": 4290,
+              "tn": 20021,
+              "fp": 6,
+              "fn": 3,
+              "recall": 0.9993011879804332,
+              "specificity": 0.9997004044539871
+            },
+            "curb": {
+              "tp": 5665,
+              "tn": 18636,
+              "fp": 11,
+              "fn": 8,
+              "recall": 0.9985898113872731,
+              "specificity": 0.9994100927763179
+            },
+            "drop": {
+              "tp": 3998,
+              "tn": 20306,
+              "fp": 10,
+              "fn": 6,
+              "recall": 0.9985014985014985,
+              "specificity": 0.9995077771214806
+            },
+            "void": {
+              "tp": 3626,
+              "tn": 20688,
+              "fp": 4,
+              "fn": 2,
+              "recall": 0.9994487320837927,
+              "specificity": 0.9998066885752948
+            }
+          }
+        },
+        "edge": {
+          "all": {
+            "tp": 13686,
+            "tn": 107761,
+            "fp": 126,
+            "fn": 27,
+            "recall": 0.9980310654123824,
+            "specificity": 0.9988321113757913
+          },
+          "by_terrain": {
+            "flat": {
+              "tp": 0,
+              "tn": 24320,
+              "fp": 0,
+              "fn": 0,
+              "recall": null,
+              "specificity": 1.0
+            },
+            "slope": {
+              "tp": 0,
+              "tn": 24288,
+              "fp": 32,
+              "fn": 0,
+              "recall": null,
+              "specificity": 0.9986842105263158
+            },
+            "curb": {
+              "tp": 0,
+              "tn": 24320,
+              "fp": 0,
+              "fn": 0,
+              "recall": null,
+              "specificity": 1.0
+            },
+            "drop": {
+              "tp": 6466,
+              "tn": 17733,
+              "fp": 94,
+              "fn": 27,
+              "recall": 0.9958416756507008,
+              "specificity": 0.9947270993436922
+            },
+            "void": {
+              "tp": 7220,
+              "tn": 17100,
+              "fp": 0,
+              "fn": 0,
+              "recall": 1.0,
+              "specificity": 1.0
+            }
+          }
+        }
+      }
+    }
+  ]
+}

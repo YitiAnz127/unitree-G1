@@ -7,7 +7,9 @@ winner. Deployment uses an ordinary 100->29 actor plus v2 feedback and brake.
 """
 import argparse
 from concurrent.futures import ProcessPoolExecutor
+import hashlib
 import json
+import math
 from pathlib import Path
 import shutil
 import tempfile
@@ -18,6 +20,7 @@ from adaptive_gait import AdaptiveGait, GATE_NAMES, HIGH, LOW, NAMES
 import evaluate
 import rough_eval
 import transfer_eval
+from train_adaptive import score as rough_score
 from train_mixed import episode, save_recipe
 from unitree_baseline.g1_sim import _session
 
@@ -73,11 +76,87 @@ def recipe(folder, frozen, vector):
 
 def collect(pool, policies, seeds, vision):
     work = [(name,panel,case,s,path,vision) for name,path in policies.items()
-            for panel,values in seeds.items() for case in TASKS[panel] for s in values]
+            for panel,values in seeds.items() for case in TASKS[panel]
+            for s in (values[case] if isinstance(values,dict) else values)]
     rows = {name:[] for name in policies}
     for name,row in pool.map(episode,work):
         rows[name].append(row)
     return rows
+
+
+def mining_probe(job):
+    role,case,seed,policy = job
+    trial = rough_eval.run((case,seed,policy))
+    return role,case,seed,{"reward":rough_score(trial), **{key:trial[key] for key in
+                           ("passed","fallen","duration_s","checks","forward_distance_m",
+                            "max_lateral_error_m","forward_speed_mae_mps","turn_error_rad","stop_drift_m")}}
+
+
+def select_layouts(rows, count, rng, parity):
+    """Reserve independent uniform draws before looking at either policy's outcome."""
+    n_random = math.ceil(count/3)
+    selected = {int(i):"uniform_random" for i in rng.choice(len(rows),n_random,replace=False)}
+
+    def priority(i, bucket):
+        prior,teacher = rows[i]["incumbent"],rows[i]["rpl"]
+        gap = teacher["reward"]-prior["reward"]
+        if bucket=="teacher_advantage":
+            return (int(teacher["passed"] and not prior["passed"]),int(not prior["passed"]),gap)
+        if bucket=="both_difficult":
+            return (int(prior["fallen"] and teacher["fallen"]),-max(prior["reward"],teacher["reward"]))
+        return (int(prior["fallen"]),int(not prior["passed"]),-prior["reward"])
+
+    for slot in range(count-n_random):
+        remaining = [i for i in range(len(rows)) if i not in selected]
+        # When possible retain an incumbent success among the selected scenarios as well.
+        successful = [i for i in remaining if rows[i]["incumbent"]["passed"]]
+        if slot==count-n_random-1 and successful and not any(rows[i]["incumbent"]["passed"] for i in selected):
+            selected[int(rng.choice(successful))] = "retained_incumbent_success"
+            continue
+        buckets = ("teacher_advantage","both_difficult") if (slot+parity)%2==0 else ("both_difficult","teacher_advantage")
+        for bucket in (*buckets,"incumbent_difficulty"):
+            options = remaining
+            if bucket=="teacher_advantage":
+                options = [i for i in remaining if (rows[i]["rpl"]["passed"] and not rows[i]["incumbent"]["passed"])
+                           or rows[i]["rpl"]["reward"]-rows[i]["incumbent"]["reward"]>.35]
+            elif bucket=="both_difficult":
+                options = [i for i in remaining if not rows[i]["rpl"]["passed"] and not rows[i]["incumbent"]["passed"]]
+            if options:
+                selected[max(options,key=lambda i:priority(i,bucket))]=bucket
+                break
+    for i,row in enumerate(rows):
+        row["selected"] = i in selected
+        row["reason"] = selected.get(i,"not_selected")
+        row["reward_gap_rpl_minus_incumbent"] = row["rpl"]["reward"]-row["incumbent"]["reward"]
+    return [rows[i]["seed"] for i in selected]
+
+
+def mine(pool,args,generation,incumbent,incumbent_info):
+    pool_seeds = {case:[51100007 + 3539*generation + 400009*i + 113*j for j in range(args.mine_pool)]
+                  for i,case in enumerate(rough_eval.CASES)}
+    jobs = [(role,case,s,path) for case,seeds in pool_seeds.items() for s in seeds
+            for role,path in (("incumbent",incumbent),("rpl",args.teacher))]
+    outcomes = {(role,case,s):value for role,case,s,value in pool.map(mining_probe,jobs)}
+    layouts,selected = [],{}
+    for i,(case,seeds) in enumerate(pool_seeds.items()):
+        group = []
+        for seed in seeds:
+            xml,z0,_,geometry,friction = rough_eval.surface(case,seed)
+            group.append({"case":case,"seed":seed,"geometry":geometry,"friction":friction,
+                          "reset_height_offset":z0,"worldbody_xml":xml,
+                          **{role:outcomes[(role,case,seed)] for role in ("incumbent","rpl")}})
+        random = np.random.default_rng(np.random.SeedSequence((args.search_seed,generation,i,6907)))
+        selected[case] = select_layouts(group,args.rough_seeds,random,generation+i)
+        layouts.extend(group)
+    folder=args.out/"curriculum"
+    folder.mkdir(exist_ok=True)
+    write_json(folder/f"generation_{generation:03d}.json",{
+        "generation":generation,"incumbent":incumbent_info,"terrain_generator":"rough_eval.surface",
+        "protocol":"g1_blind_rough_v1 (RPL uses its native depth input)",
+        "uniform_draws_per_terrain":math.ceil(args.rough_seeds/3),
+        "selected_seeds":selected,"layouts":layouts})
+    print(f"Mined generation {generation}: selected {sum(map(len,selected.values()))}/{len(layouts)} layouts",flush=True)
+    return selected
 
 
 def metrics(rows):
@@ -125,10 +204,21 @@ def main():
     p.add_argument("--rough-seeds",type=int,default=3,help="Fresh seeds per rough case and generation")
     p.add_argument("--shortlist",type=int,default=3)
     p.add_argument("--search-seed",type=int,default=34179)
+    p.add_argument("--hard-mine",action="store_true",help="Use paired physical trials of the incumbent and RPL to sample rough layouts")
+    p.add_argument("--teacher",type=Path,help="Published RPL depth-student ONNX for paired terrain scoring")
+    p.add_argument("--mine-pool",type=int,default=6,help="Fresh layouts per terrain before selection")
     args=p.parse_args()
     if not (args.workers>=1 and args.generations>=1 and 2<=args.shortlist<args.population
             and 1<=args.rough_seeds<=12):
         p.error("Require workers/generations >= 1, 2 <= shortlist < population, and 1-12 rough seeds")
+    if args.hard_mine != (args.teacher is not None):
+        p.error("Pass --hard-mine and --teacher together")
+    if args.hard_mine:
+        if not args.rough_seeds<=args.mine_pool<=24:
+            p.error("--mine-pool must cover --rough-seeds and be <= 24")
+        args.teacher = args.teacher.resolve(strict=True)
+        if [v.name for v in _session(args.teacher).get_inputs()] != ["actor_obs_lower_body","actor_obs_upper_body"]:
+            p.error("--teacher must be the RPL depth-student ONNX")
     frozen,initial = start(args)
     rng = np.random.default_rng(args.search_seed)
     mean,sigma = initial.copy(),STD.copy()
@@ -140,6 +230,12 @@ def main():
               "population":args.population,"shortlist":args.shortlist,"rough_seeds_per_case":args.rough_seeds,
               "generations":args.generations,"history":history,
               "selection":"Navigation and loaded trials: zero hazards and completion first. Then rough falls, passes and mixed return."}
+    if args.hard_mine:
+        report["curriculum"]={"method":"RPL/previous-controller paired terrain selection",
+                              "teacher":str(args.teacher),"teacher_sha256":hashlib.sha256(args.teacher.read_bytes()).hexdigest(),
+                              "teacher_source":"https://github.com/amazon-far/RPL/tree/1ca0250ba3745381cfbfb2b72ebcf55e995076da",
+                              "pool_per_terrain":args.mine_pool,"selected_per_terrain":args.rough_seeds,
+                              "records":"curriculum/generation_*.json","uniform_minimum":math.ceil(args.rough_seeds/3)}
     with tempfile.TemporaryDirectory(prefix="search_",dir=args.out) as tmp, ProcessPoolExecutor(max_workers=args.workers) as pool:
         work = Path(tmp)
         initial_path = recipe(work/"initial",frozen,initial)
@@ -155,6 +251,14 @@ def main():
         for gen in range(1,args.generations+1):
             seeds = {"rough":tuple(41100007 + 2117*gen+97*j for j in range(args.rough_seeds)),
                      "navigation":(41220037+2017*gen,), "loaded":(41330047+2081*gen,)}
+            if args.hard_mine:
+                # Start with the previous round's frozen recipe. Later rounds probe the
+                # validated incumbent on this run's actor before changing any candidate.
+                previous = args.base.resolve() if gen==1 else args.out/"gait.json"
+                details = ({"source":"previous_round","recipe":str(previous)} if gen==1 else
+                           {"source":"current_run_incumbent","validated_generation":report["selected"]["generation"],
+                            "actor":"../actor.onnx","braking":"../braking.json","parameters":best.tolist()})
+                seeds["rough"] = mine(pool,args,gen,previous,details)
             # All agents see the same seeds in one generation. Half the proposals are
             # mirrored to reduce variation in the estimated promising directions.
             noise = rng.normal(size=((args.population-1+1)//2,len(mean)))

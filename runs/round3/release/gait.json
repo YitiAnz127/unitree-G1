@@ -1,0 +1,8 @@
+{
+  "format": "g1-feedback-v1",
+  "actor": "gait.onnx",
+  "motion_feedback": "feedback.npz",
+  "braking": "braking.json",
+  "navigator": "navigator.json",
+  "perception": "perception.onnx"
+}

@@ -1,0 +1,482 @@
+[
+  {
+    "panel": "rough",
+    "case": "gravel",
+    "seed": 42031007,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 4.0196869049278945,
+    "torque_margin": null
+  },
+  {
+    "panel": "rough",
+    "case": "gravel",
+    "seed": 42031039,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 3.900820714387076,
+    "torque_margin": null
+  },
+  {
+    "panel": "rough",
+    "case": "gravel",
+    "seed": 42031117,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 4.131515884487102,
+    "torque_margin": null
+  },
+  {
+    "panel": "rough",
+    "case": "gravel",
+    "seed": 42031181,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 3.995354398351631,
+    "torque_margin": null
+  },
+  {
+    "panel": "rough",
+    "case": "gravel",
+    "seed": 42031237,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 4.013957324826782,
+    "torque_margin": null
+  },
+  {
+    "panel": "rough",
+    "case": "gravel",
+    "seed": 42031319,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 3.9308189809999945,
+    "torque_margin": null
+  },
+  {
+    "panel": "rough",
+    "case": "cross_slope",
+    "seed": 42031007,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 3.407754660556407,
+    "torque_margin": null
+  },
+  {
+    "panel": "rough",
+    "case": "cross_slope",
+    "seed": 42031039,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 3.8680545865628337,
+    "torque_margin": null
+  },
+  {
+    "panel": "rough",
+    "case": "cross_slope",
+    "seed": 42031117,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 3.325146929393942,
+    "torque_margin": null
+  },
+  {
+    "panel": "rough",
+    "case": "cross_slope",
+    "seed": 42031181,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 3.7497556133162657,
+    "torque_margin": null
+  },
+  {
+    "panel": "rough",
+    "case": "cross_slope",
+    "seed": 42031237,
+    "passed": false,
+    "fallen": false,
+    "unsafe": false,
+    "score": -0.02553227132539193,
+    "torque_margin": null
+  },
+  {
+    "panel": "rough",
+    "case": "cross_slope",
+    "seed": 42031319,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 3.2390775386280586,
+    "torque_margin": null
+  },
+  {
+    "panel": "rough",
+    "case": "stairs",
+    "seed": 42031007,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 3.5301985646835354,
+    "torque_margin": null
+  },
+  {
+    "panel": "rough",
+    "case": "stairs",
+    "seed": 42031039,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 3.7357673439290275,
+    "torque_margin": null
+  },
+  {
+    "panel": "rough",
+    "case": "stairs",
+    "seed": 42031117,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 3.9011134455394036,
+    "torque_margin": null
+  },
+  {
+    "panel": "rough",
+    "case": "stairs",
+    "seed": 42031181,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 4.0761756501231154,
+    "torque_margin": null
+  },
+  {
+    "panel": "rough",
+    "case": "stairs",
+    "seed": 42031237,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 3.9079691610341674,
+    "torque_margin": null
+  },
+  {
+    "panel": "rough",
+    "case": "stairs",
+    "seed": 42031319,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 4.1295927740391845,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "indoor",
+    "seed": 42110123,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "indoor",
+    "seed": 42110189,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "indoor",
+    "seed": 42110239,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "threshold",
+    "seed": 42110123,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "threshold",
+    "seed": 42110189,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "threshold",
+    "seed": 42110239,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "sidewalk",
+    "seed": 42110123,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "sidewalk",
+    "seed": 42110189,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "sidewalk",
+    "seed": 42110239,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "ramp",
+    "seed": 42110123,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "ramp",
+    "seed": 42110189,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "ramp",
+    "seed": 42110239,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "curb",
+    "seed": 42110123,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "curb",
+    "seed": 42110189,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "curb",
+    "seed": 42110239,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "pedestrian",
+    "seed": 42110123,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "pedestrian",
+    "seed": 42110189,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "pedestrian",
+    "seed": 42110239,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "edge",
+    "seed": 42110123,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "edge",
+    "seed": 42110189,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "edge",
+    "seed": 42110239,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "depth_loss",
+    "seed": 42110123,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "depth_loss",
+    "seed": 42110189,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "navigation",
+    "case": "depth_loss",
+    "seed": 42110239,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": null
+  },
+  {
+    "panel": "loaded",
+    "case": "curb",
+    "seed": 42221013,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": 1.0
+  },
+  {
+    "panel": "loaded",
+    "case": "curb",
+    "seed": 42221119,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": 1.0
+  },
+  {
+    "panel": "loaded",
+    "case": "curb",
+    "seed": 42221163,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": 1.0
+  },
+  {
+    "panel": "loaded",
+    "case": "depth_loss",
+    "seed": 42221013,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": 1.0
+  },
+  {
+    "panel": "loaded",
+    "case": "depth_loss",
+    "seed": 42221119,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": 1.0
+  },
+  {
+    "panel": "loaded",
+    "case": "depth_loss",
+    "seed": 42221163,
+    "passed": true,
+    "fallen": false,
+    "unsafe": false,
+    "score": 1.0,
+    "torque_margin": 1.0
+  }
+]
