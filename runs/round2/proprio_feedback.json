@@ -1,0 +1,6 @@
+{
+  "format": "g1-feedback-v1",
+  "actor": "proprio/gait.onnx",
+  "motion_feedback": "adaptive/adaptive.npz",
+  "braking": "brake/braking.json"
+}

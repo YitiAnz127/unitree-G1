@@ -1,0 +1,970 @@
+{
+  "policy": "runs/round2/proprio_feedback.json",
+  "split": "holdout",
+  "panel": "rough",
+  "rows": [
+    {
+      "kind": "gravel",
+      "seed": 9620021,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": true,
+        "speed": true,
+        "turn": true,
+        "stop": true
+      },
+      "fallen": false,
+      "duration_s": 11.50000000000051,
+      "geometry": {
+        "stone_count": 140,
+        "protrusion_m": [
+          0.010126052035937663,
+          0.03792064703554888
+        ]
+      },
+      "friction": 0.8217406054763919,
+      "foot_contact_geoms": [
+        "stone_0_4",
+        "stone_0_5",
+        "stone_10_6",
+        "stone_11_4",
+        "stone_11_5",
+        "stone_11_6",
+        "stone_1_5",
+        "stone_2_4",
+        "stone_3_4",
+        "stone_4_6",
+        "stone_7_4",
+        "stone_7_6",
+        "stone_8_5",
+        "stone_9_3"
+      ],
+      "forward_distance_m": 3.5484656263594045,
+      "max_lateral_error_m": 0.08883517829362984,
+      "forward_speed_mae_mps": 0.0624174861928399,
+      "target_turn_rad": 0.36,
+      "actual_turn_rad": 0.3463439938424854,
+      "turn_error_rad": 0.01365600615751461,
+      "stop_drift_m": 0.042200428015367185
+    },
+    {
+      "kind": "gravel",
+      "seed": 9620147,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": true,
+        "speed": true,
+        "turn": true,
+        "stop": true
+      },
+      "fallen": false,
+      "duration_s": 11.50000000000051,
+      "geometry": {
+        "stone_count": 140,
+        "protrusion_m": [
+          0.010051301629485681,
+          0.03791709940731244
+        ]
+      },
+      "friction": 0.9151977617384901,
+      "foot_contact_geoms": [
+        "stone_0_4",
+        "stone_0_5",
+        "stone_11_4",
+        "stone_12_4",
+        "stone_13_5",
+        "stone_13_6",
+        "stone_1_5",
+        "stone_2_4",
+        "stone_3_4",
+        "stone_3_6",
+        "stone_4_3",
+        "stone_4_6",
+        "stone_7_6",
+        "stone_9_5"
+      ],
+      "forward_distance_m": 3.5118000810854006,
+      "max_lateral_error_m": 0.08340351552166525,
+      "forward_speed_mae_mps": 0.06818294934551163,
+      "target_turn_rad": 0.36,
+      "actual_turn_rad": 0.35047646350129136,
+      "turn_error_rad": 0.009523536498708629,
+      "stop_drift_m": 0.04222893930292446
+    },
+    {
+      "kind": "gravel",
+      "seed": 9620311,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": true,
+        "speed": true,
+        "turn": true,
+        "stop": true
+      },
+      "fallen": false,
+      "duration_s": 11.50000000000051,
+      "geometry": {
+        "stone_count": 140,
+        "protrusion_m": [
+          0.011115668687567241,
+          0.037945827829208245
+        ]
+      },
+      "friction": 0.9075598734964586,
+      "foot_contact_geoms": [
+        "stone_0_4",
+        "stone_0_5",
+        "stone_10_5",
+        "stone_13_3",
+        "stone_13_6",
+        "stone_1_5",
+        "stone_2_4",
+        "stone_3_4",
+        "stone_4_4",
+        "stone_4_6",
+        "stone_4_7",
+        "stone_5_6",
+        "stone_6_4",
+        "stone_7_4",
+        "stone_8_4",
+        "stone_8_6"
+      ],
+      "forward_distance_m": 3.4621659388222863,
+      "max_lateral_error_m": 0.15572634040937522,
+      "forward_speed_mae_mps": 0.06550039630415724,
+      "target_turn_rad": 0.36,
+      "actual_turn_rad": 0.3445387056901684,
+      "turn_error_rad": 0.015461294309831564,
+      "stop_drift_m": 0.04211875056976746
+    },
+    {
+      "kind": "gravel",
+      "seed": 9620453,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": true,
+        "speed": true,
+        "turn": true,
+        "stop": true
+      },
+      "fallen": false,
+      "duration_s": 11.50000000000051,
+      "geometry": {
+        "stone_count": 140,
+        "protrusion_m": [
+          0.010038647313339302,
+          0.03761286012904768
+        ]
+      },
+      "friction": 0.8176903213201369,
+      "foot_contact_geoms": [
+        "stone_0_5",
+        "stone_10_4",
+        "stone_10_5",
+        "stone_11_5",
+        "stone_13_5",
+        "stone_13_6",
+        "stone_1_5",
+        "stone_2_4",
+        "stone_3_4",
+        "stone_4_5",
+        "stone_5_4",
+        "stone_5_5",
+        "stone_6_4",
+        "stone_8_5",
+        "stone_9_4",
+        "stone_9_5",
+        "stone_9_6"
+      ],
+      "forward_distance_m": 3.4677174299499747,
+      "max_lateral_error_m": 0.08077103304870395,
+      "forward_speed_mae_mps": 0.05507197577362857,
+      "target_turn_rad": -0.36,
+      "actual_turn_rad": -0.3524800846982347,
+      "turn_error_rad": 0.007519915301765268,
+      "stop_drift_m": 0.041941779578353496
+    },
+    {
+      "kind": "gravel",
+      "seed": 9620579,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": true,
+        "speed": true,
+        "turn": true,
+        "stop": true
+      },
+      "fallen": false,
+      "duration_s": 11.50000000000051,
+      "geometry": {
+        "stone_count": 140,
+        "protrusion_m": [
+          0.010030756138366239,
+          0.03796998624515576
+        ]
+      },
+      "friction": 0.7691026916470284,
+      "foot_contact_geoms": [
+        "stone_0_4",
+        "stone_0_5",
+        "stone_11_3",
+        "stone_11_4",
+        "stone_11_6",
+        "stone_12_3",
+        "stone_12_4",
+        "stone_13_6",
+        "stone_1_5",
+        "stone_1_6",
+        "stone_2_4",
+        "stone_3_4",
+        "stone_3_5",
+        "stone_3_6",
+        "stone_5_4",
+        "stone_6_4",
+        "stone_7_5",
+        "stone_8_3",
+        "stone_8_4",
+        "stone_8_5",
+        "stone_9_3",
+        "stone_9_4"
+      ],
+      "forward_distance_m": 3.413548487268887,
+      "max_lateral_error_m": 0.07917409616540709,
+      "forward_speed_mae_mps": 0.057767111054747154,
+      "target_turn_rad": 0.36,
+      "actual_turn_rad": 0.3448282009318793,
+      "turn_error_rad": 0.015171799068120662,
+      "stop_drift_m": 0.03708300752617686
+    },
+    {
+      "kind": "gravel",
+      "seed": 9620697,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": true,
+        "speed": true,
+        "turn": true,
+        "stop": true
+      },
+      "fallen": false,
+      "duration_s": 11.50000000000051,
+      "geometry": {
+        "stone_count": 140,
+        "protrusion_m": [
+          0.011235056510792481,
+          0.03788736030995828
+        ]
+      },
+      "friction": 0.7449952818928761,
+      "foot_contact_geoms": [
+        "stone_0_3",
+        "stone_0_5",
+        "stone_10_5",
+        "stone_11_4",
+        "stone_12_4",
+        "stone_13_5",
+        "stone_1_4",
+        "stone_1_5",
+        "stone_2_4",
+        "stone_3_4",
+        "stone_3_6",
+        "stone_4_4",
+        "stone_5_4",
+        "stone_5_6",
+        "stone_6_4",
+        "stone_7_6",
+        "stone_8_6",
+        "stone_9_4"
+      ],
+      "forward_distance_m": 3.5182494440585166,
+      "max_lateral_error_m": 0.1497416062674944,
+      "forward_speed_mae_mps": 0.053788084767485866,
+      "target_turn_rad": -0.36,
+      "actual_turn_rad": -0.3500288605355031,
+      "turn_error_rad": 0.009971139464496903,
+      "stop_drift_m": 0.04213866914535153
+    },
+    {
+      "kind": "gravel",
+      "seed": 9620833,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": true,
+        "speed": true,
+        "turn": true,
+        "stop": true
+      },
+      "fallen": false,
+      "duration_s": 11.50000000000051,
+      "geometry": {
+        "stone_count": 140,
+        "protrusion_m": [
+          0.010034361298225922,
+          0.03782831212607291
+        ]
+      },
+      "friction": 0.7873814674877563,
+      "foot_contact_geoms": [
+        "stone_0_5",
+        "stone_11_5",
+        "stone_12_3",
+        "stone_12_5",
+        "stone_13_5",
+        "stone_1_5",
+        "stone_2_4",
+        "stone_3_4",
+        "stone_4_6",
+        "stone_5_3",
+        "stone_5_6",
+        "stone_6_3",
+        "stone_8_4",
+        "stone_9_4"
+      ],
+      "forward_distance_m": 3.5946483212710767,
+      "max_lateral_error_m": 0.09485956818335112,
+      "forward_speed_mae_mps": 0.056867991448805603,
+      "target_turn_rad": -0.36,
+      "actual_turn_rad": -0.3506927457205965,
+      "turn_error_rad": 0.009307254279403487,
+      "stop_drift_m": 0.042471639760903915
+    },
+    {
+      "kind": "gravel",
+      "seed": 9620941,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": true,
+        "speed": true,
+        "turn": true,
+        "stop": true
+      },
+      "fallen": false,
+      "duration_s": 11.50000000000051,
+      "geometry": {
+        "stone_count": 140,
+        "protrusion_m": [
+          0.010091734675768018,
+          0.03789377477863087
+        ]
+      },
+      "friction": 0.7752249733700723,
+      "foot_contact_geoms": [
+        "stone_0_4",
+        "stone_0_5",
+        "stone_10_6",
+        "stone_11_4",
+        "stone_12_6",
+        "stone_13_6",
+        "stone_1_5",
+        "stone_2_4",
+        "stone_3_3",
+        "stone_3_4",
+        "stone_3_6",
+        "stone_4_6",
+        "stone_6_5",
+        "stone_7_5",
+        "stone_9_4",
+        "stone_9_6"
+      ],
+      "forward_distance_m": 3.407743402393922,
+      "max_lateral_error_m": 0.09805565994914327,
+      "forward_speed_mae_mps": 0.06268797821482647,
+      "target_turn_rad": 0.36,
+      "actual_turn_rad": 0.3446223727938538,
+      "turn_error_rad": 0.01537762720614616,
+      "stop_drift_m": 0.03696523043712099
+    },
+    {
+      "kind": "cross_slope",
+      "seed": 9620021,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": true,
+        "speed": true,
+        "turn": true,
+        "stop": true
+      },
+      "fallen": false,
+      "duration_s": 11.50000000000051,
+      "geometry": {
+        "slope_deg": 4.245776075295901
+      },
+      "friction": 0.8789780319485326,
+      "foot_contact_geoms": [
+        "crossfall"
+      ],
+      "forward_distance_m": 3.4017356512169634,
+      "max_lateral_error_m": 0.42189732174585287,
+      "forward_speed_mae_mps": 0.04340970910492221,
+      "target_turn_rad": 0.36,
+      "actual_turn_rad": 0.3591592982565671,
+      "turn_error_rad": 0.0008407017434328701,
+      "stop_drift_m": 0.09371783724562147
+    },
+    {
+      "kind": "cross_slope",
+      "seed": 9620147,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": true,
+        "speed": true,
+        "turn": true,
+        "stop": true
+      },
+      "fallen": false,
+      "duration_s": 11.50000000000051,
+      "geometry": {
+        "slope_deg": 6.363741988682067
+      },
+      "friction": 0.7327981550069722,
+      "foot_contact_geoms": [
+        "crossfall"
+      ],
+      "forward_distance_m": 3.058649976539185,
+      "max_lateral_error_m": 0.6295499588369642,
+      "forward_speed_mae_mps": 0.08999080601918875,
+      "target_turn_rad": 0.36,
+      "actual_turn_rad": 0.36123198248296656,
+      "turn_error_rad": 0.001231982482966576,
+      "stop_drift_m": 0.10036101901725644
+    },
+    {
+      "kind": "cross_slope",
+      "seed": 9620311,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": true,
+        "speed": true,
+        "turn": true,
+        "stop": true
+      },
+      "fallen": false,
+      "duration_s": 11.50000000000051,
+      "geometry": {
+        "slope_deg": 6.483973765711474
+      },
+      "friction": 0.8278120717762625,
+      "foot_contact_geoms": [
+        "crossfall"
+      ],
+      "forward_distance_m": 3.1499100595991587,
+      "max_lateral_error_m": 0.5683659398357391,
+      "forward_speed_mae_mps": 0.07657039833451759,
+      "target_turn_rad": 0.36,
+      "actual_turn_rad": 0.36598514306416535,
+      "turn_error_rad": 0.005985143064165366,
+      "stop_drift_m": 0.09863159783405041
+    },
+    {
+      "kind": "cross_slope",
+      "seed": 9620453,
+      "passed": false,
+      "checks": {
+        "upright": true,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": false,
+        "speed": true,
+        "turn": true,
+        "stop": true
+      },
+      "fallen": false,
+      "duration_s": 11.50000000000051,
+      "geometry": {
+        "slope_deg": -7.87326831853237
+      },
+      "friction": 0.7566485864361191,
+      "foot_contact_geoms": [
+        "crossfall"
+      ],
+      "forward_distance_m": 3.410267127070368,
+      "max_lateral_error_m": 0.8758342335425505,
+      "forward_speed_mae_mps": 0.05767166719994786,
+      "target_turn_rad": -0.36,
+      "actual_turn_rad": -0.39019629675991263,
+      "turn_error_rad": 0.030196296759912644,
+      "stop_drift_m": 0.10661532397520916
+    },
+    {
+      "kind": "cross_slope",
+      "seed": 9620579,
+      "passed": false,
+      "checks": {
+        "upright": true,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": false,
+        "speed": true,
+        "turn": true,
+        "stop": true
+      },
+      "fallen": false,
+      "duration_s": 11.50000000000051,
+      "geometry": {
+        "slope_deg": 7.764136377448514
+      },
+      "friction": 0.8855192510274259,
+      "foot_contact_geoms": [
+        "crossfall"
+      ],
+      "forward_distance_m": 3.033035744067163,
+      "max_lateral_error_m": 0.6837083309182121,
+      "forward_speed_mae_mps": 0.09328992580031555,
+      "target_turn_rad": 0.36,
+      "actual_turn_rad": 0.3699386597181409,
+      "turn_error_rad": 0.009938659718140896,
+      "stop_drift_m": 0.10700046515567997
+    },
+    {
+      "kind": "cross_slope",
+      "seed": 9620697,
+      "passed": false,
+      "checks": {
+        "upright": true,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": false,
+        "speed": true,
+        "turn": true,
+        "stop": false
+      },
+      "fallen": false,
+      "duration_s": 11.50000000000051,
+      "geometry": {
+        "slope_deg": 7.6610364935760025
+      },
+      "friction": 0.7477525775800498,
+      "foot_contact_geoms": [
+        "crossfall"
+      ],
+      "forward_distance_m": 2.9713336689605785,
+      "max_lateral_error_m": 0.7689293422817318,
+      "forward_speed_mae_mps": 0.10212409792455049,
+      "target_turn_rad": -0.36,
+      "actual_turn_rad": -0.34993114532678693,
+      "turn_error_rad": 0.010068854673213057,
+      "stop_drift_m": 0.12620886054786182
+    },
+    {
+      "kind": "cross_slope",
+      "seed": 9620833,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": true,
+        "speed": true,
+        "turn": true,
+        "stop": true
+      },
+      "fallen": false,
+      "duration_s": 11.50000000000051,
+      "geometry": {
+        "slope_deg": 5.83630111543346
+      },
+      "friction": 0.7813456534803016,
+      "foot_contact_geoms": [
+        "crossfall"
+      ],
+      "forward_distance_m": 3.262231457487528,
+      "max_lateral_error_m": 0.4796576178525902,
+      "forward_speed_mae_mps": 0.06407966756740409,
+      "target_turn_rad": -0.36,
+      "actual_turn_rad": -0.3448932217399205,
+      "turn_error_rad": 0.0151067782600795,
+      "stop_drift_m": 0.10570112879420449
+    },
+    {
+      "kind": "cross_slope",
+      "seed": 9620941,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": true,
+        "speed": true,
+        "turn": true,
+        "stop": true
+      },
+      "fallen": false,
+      "duration_s": 11.50000000000051,
+      "geometry": {
+        "slope_deg": -6.305860930477668
+      },
+      "friction": 0.8216123911901587,
+      "foot_contact_geoms": [
+        "crossfall"
+      ],
+      "forward_distance_m": 3.5096779033815353,
+      "max_lateral_error_m": 0.5048200151042378,
+      "forward_speed_mae_mps": 0.043349042199084864,
+      "target_turn_rad": 0.36,
+      "actual_turn_rad": 0.3477546670679297,
+      "turn_error_rad": 0.012245332932070307,
+      "stop_drift_m": 0.07939893069050141
+    },
+    {
+      "kind": "stairs",
+      "seed": 9620021,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": true,
+        "speed": true,
+        "turn": true,
+        "stop": true
+      },
+      "fallen": false,
+      "duration_s": 11.50000000000051,
+      "geometry": {
+        "riser_x_m": [
+          0.6746893915023718,
+          1.158188287798144,
+          1.5688930306391238
+        ],
+        "riser_heights_m": [
+          0.05492324894109193,
+          0.04534979252919694,
+          0.048193010916202816
+        ]
+      },
+      "friction": 0.7484436632794456,
+      "foot_contact_geoms": [
+        "stair_0",
+        "stair_1",
+        "stair_2"
+      ],
+      "forward_distance_m": 3.630030079962131,
+      "max_lateral_error_m": 0.11346692942186463,
+      "forward_speed_mae_mps": 0.05710330303570307,
+      "target_turn_rad": 0.36,
+      "actual_turn_rad": 0.3444465373196375,
+      "turn_error_rad": 0.015553462680362506,
+      "stop_drift_m": 0.04022734552275764
+    },
+    {
+      "kind": "stairs",
+      "seed": 9620147,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": true,
+        "speed": true,
+        "turn": true,
+        "stop": true
+      },
+      "fallen": false,
+      "duration_s": 11.50000000000051,
+      "geometry": {
+        "riser_x_m": [
+          0.7176360239027475,
+          1.1505123654610532,
+          1.5345143581940581
+        ],
+        "riser_heights_m": [
+          0.04654489282506939,
+          0.058178200086945325,
+          0.041845297216990776
+        ]
+      },
+      "friction": 0.7270532896557217,
+      "foot_contact_geoms": [
+        "stair_0",
+        "stair_1",
+        "stair_2"
+      ],
+      "forward_distance_m": 3.4396611414847253,
+      "max_lateral_error_m": 0.12512715778105854,
+      "forward_speed_mae_mps": 0.042056529033224925,
+      "target_turn_rad": 0.36,
+      "actual_turn_rad": 0.3472990551814433,
+      "turn_error_rad": 0.012700944818556714,
+      "stop_drift_m": 0.036351393237002275
+    },
+    {
+      "kind": "stairs",
+      "seed": 9620311,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": true,
+        "speed": true,
+        "turn": true,
+        "stop": true
+      },
+      "fallen": false,
+      "duration_s": 11.50000000000051,
+      "geometry": {
+        "riser_x_m": [
+          0.6596555192339298,
+          1.0339747905656291,
+          1.4443400395330028
+        ],
+        "riser_heights_m": [
+          0.06027346743943369,
+          0.04872948929697309,
+          0.05334350709108163
+        ]
+      },
+      "friction": 0.7736290797083402,
+      "foot_contact_geoms": [
+        "stair_0",
+        "stair_1",
+        "stair_2"
+      ],
+      "forward_distance_m": 3.5005841628181398,
+      "max_lateral_error_m": 0.07398644563528113,
+      "forward_speed_mae_mps": 0.031035246874750302,
+      "target_turn_rad": 0.36,
+      "actual_turn_rad": 0.3463802035369976,
+      "turn_error_rad": 0.013619796463002376,
+      "stop_drift_m": 0.04073726327841906
+    },
+    {
+      "kind": "stairs",
+      "seed": 9620453,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": true,
+        "speed": true,
+        "turn": true,
+        "stop": true
+      },
+      "fallen": false,
+      "duration_s": 11.50000000000051,
+      "geometry": {
+        "riser_x_m": [
+          0.6825595333668902,
+          1.1580138559017268,
+          1.5522759831760822
+        ],
+        "riser_heights_m": [
+          0.045317845314345725,
+          0.0727405897342107,
+          0.04059623021196876
+        ]
+      },
+      "friction": 0.8392245936520358,
+      "foot_contact_geoms": [
+        "stair_0",
+        "stair_1",
+        "stair_2"
+      ],
+      "forward_distance_m": 3.7083152108201682,
+      "max_lateral_error_m": 0.07340488763137455,
+      "forward_speed_mae_mps": 0.09545006570915214,
+      "target_turn_rad": -0.36,
+      "actual_turn_rad": -0.3512023348588429,
+      "turn_error_rad": 0.008797665141157096,
+      "stop_drift_m": 0.04107683124704452
+    },
+    {
+      "kind": "stairs",
+      "seed": 9620579,
+      "passed": false,
+      "checks": {
+        "upright": true,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": true,
+        "speed": false,
+        "turn": true,
+        "stop": true
+      },
+      "fallen": false,
+      "duration_s": 11.50000000000051,
+      "geometry": {
+        "riser_x_m": [
+          0.6635813461301491,
+          1.0476434092543707,
+          1.4967508076621343
+        ],
+        "riser_heights_m": [
+          0.05836195767478117,
+          0.07181240189915078,
+          0.04054944785642581
+        ]
+      },
+      "friction": 0.7204649443603639,
+      "foot_contact_geoms": [
+        "stair_0",
+        "stair_1",
+        "stair_2"
+      ],
+      "forward_distance_m": 2.9084328599569034,
+      "max_lateral_error_m": 0.2841306142693799,
+      "forward_speed_mae_mps": 0.22454734129184997,
+      "target_turn_rad": 0.36,
+      "actual_turn_rad": 0.35095847776020056,
+      "turn_error_rad": 0.009041522239799427,
+      "stop_drift_m": 0.04068406359914802
+    },
+    {
+      "kind": "stairs",
+      "seed": 9620697,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": true,
+        "speed": true,
+        "turn": true,
+        "stop": true
+      },
+      "fallen": false,
+      "duration_s": 11.50000000000051,
+      "geometry": {
+        "riser_x_m": [
+          0.6835818262552923,
+          1.139757056474664,
+          1.5312610656939785
+        ],
+        "riser_heights_m": [
+          0.043996079375236904,
+          0.04505299923903594,
+          0.05075335097302962
+        ]
+      },
+      "friction": 0.8749690251434549,
+      "foot_contact_geoms": [
+        "stair_0",
+        "stair_1",
+        "stair_2"
+      ],
+      "forward_distance_m": 3.414850365103448,
+      "max_lateral_error_m": 0.0959373329764313,
+      "forward_speed_mae_mps": 0.04964941340588899,
+      "target_turn_rad": -0.36,
+      "actual_turn_rad": -0.3528155115562082,
+      "turn_error_rad": 0.00718448844379177,
+      "stop_drift_m": 0.04115254967396136
+    },
+    {
+      "kind": "stairs",
+      "seed": 9620833,
+      "passed": true,
+      "checks": {
+        "upright": true,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": true,
+        "speed": true,
+        "turn": true,
+        "stop": true
+      },
+      "fallen": false,
+      "duration_s": 11.50000000000051,
+      "geometry": {
+        "riser_x_m": [
+          0.635189877211299,
+          1.03796881952178,
+          1.4783335823360417
+        ],
+        "riser_heights_m": [
+          0.04744388784676173,
+          0.05080469832746105,
+          0.07455528435665729
+        ]
+      },
+      "friction": 0.7349918267879302,
+      "foot_contact_geoms": [
+        "stair_0",
+        "stair_1",
+        "stair_2"
+      ],
+      "forward_distance_m": 3.4427599307015853,
+      "max_lateral_error_m": 0.10643568442383651,
+      "forward_speed_mae_mps": 0.041817869970086886,
+      "target_turn_rad": -0.36,
+      "actual_turn_rad": -0.35320766961968575,
+      "turn_error_rad": 0.006792330380314238,
+      "stop_drift_m": 0.04069382935277947
+    },
+    {
+      "kind": "stairs",
+      "seed": 9620941,
+      "passed": false,
+      "checks": {
+        "upright": false,
+        "on_test_surface": true,
+        "progress": true,
+        "within_lane": true,
+        "speed": false,
+        "turn": false,
+        "stop": false
+      },
+      "fallen": true,
+      "duration_s": 5.039999999999667,
+      "geometry": {
+        "riser_x_m": [
+          0.6267922861578272,
+          1.0870424585770952,
+          1.5383891438596415
+        ],
+        "riser_heights_m": [
+          0.05979461615242393,
+          0.04916812080645111,
+          0.07763917478667512
+        ]
+      },
+      "friction": 0.8631251416439983,
+      "foot_contact_geoms": [
+        "stair_0",
+        "stair_1",
+        "stair_2"
+      ],
+      "forward_distance_m": 3.8888704095911226,
+      "max_lateral_error_m": 0.3517679289810676,
+      "forward_speed_mae_mps": 0.36772167894210345,
+      "target_turn_rad": 0.36,
+      "actual_turn_rad": null,
+      "turn_error_rad": null,
+      "stop_drift_m": null
+    }
+  ]
+}

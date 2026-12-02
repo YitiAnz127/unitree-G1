@@ -1,0 +1,6 @@
+{
+  "format": "g1-feedback-v1",
+  "actor": "../../holosoma_baseline/fastsac_g1_29dof.onnx",
+  "motion_feedback": "adaptive/adaptive.npz",
+  "braking": "brake/braking.json"
+}

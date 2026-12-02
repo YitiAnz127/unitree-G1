@@ -1,0 +1,120 @@
+{
+  "train_seed": 1729,
+  "test_seed": 91920,
+  "train_scenes": 125,
+  "test_scenes": 41,
+  "views_per_scene": 24,
+  "epochs": 80,
+  "training_sectors": 57000,
+  "test_sectors": 18696,
+  "device": "cuda:0",
+  "torch_version": "2.5.1+cu124",
+  "mujoco_version": "3.3.7",
+  "sensor_metrics": {
+    "obstacle": {
+      "all": {
+        "tp": 2859,
+        "tn": 15828,
+        "fp": 4,
+        "fn": 5,
+        "recall": 0.9982541899441341,
+        "specificity": 0.9997473471450228
+      },
+      "by_terrain": {
+        "flat": {
+          "tp": 590,
+          "tn": 3514,
+          "fp": 0,
+          "fn": 0,
+          "recall": 1.0,
+          "specificity": 1.0
+        },
+        "slope": {
+          "tp": 575,
+          "tn": 3071,
+          "fp": 2,
+          "fn": 0,
+          "recall": 1.0,
+          "specificity": 0.9993491701919948
+        },
+        "curb": {
+          "tp": 975,
+          "tn": 2670,
+          "fp": 1,
+          "fn": 2,
+          "recall": 0.9979529170931423,
+          "specificity": 0.9996256083863722
+        },
+        "drop": {
+          "tp": 420,
+          "tn": 3226,
+          "fp": 0,
+          "fn": 2,
+          "recall": 0.995260663507109,
+          "specificity": 1.0
+        },
+        "void": {
+          "tp": 299,
+          "tn": 3347,
+          "fp": 1,
+          "fn": 1,
+          "recall": 0.9966666666666667,
+          "specificity": 0.9997013142174432
+        }
+      }
+    },
+    "edge": {
+      "all": {
+        "tp": 2001,
+        "tn": 16682,
+        "fp": 10,
+        "fn": 3,
+        "recall": 0.9985029940119761,
+        "specificity": 0.9994009106158639
+      },
+      "by_terrain": {
+        "flat": {
+          "tp": 0,
+          "tn": 4104,
+          "fp": 0,
+          "fn": 0,
+          "recall": null,
+          "specificity": 1.0
+        },
+        "slope": {
+          "tp": 0,
+          "tn": 3644,
+          "fp": 4,
+          "fn": 0,
+          "recall": null,
+          "specificity": 0.9989035087719298
+        },
+        "curb": {
+          "tp": 0,
+          "tn": 3648,
+          "fp": 0,
+          "fn": 0,
+          "recall": null,
+          "specificity": 1.0
+        },
+        "drop": {
+          "tp": 961,
+          "tn": 2678,
+          "fp": 6,
+          "fn": 3,
+          "recall": 0.9968879668049793,
+          "specificity": 0.9977645305514158
+        },
+        "void": {
+          "tp": 1040,
+          "tn": 2608,
+          "fp": 0,
+          "fn": 0,
+          "recall": 1.0,
+          "specificity": 1.0
+        }
+      }
+    }
+  },
+  "onnx_max_abs_error": 7.489143172279e-08
+}

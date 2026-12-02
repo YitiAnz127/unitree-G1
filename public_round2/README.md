@@ -1,0 +1,9 @@
+# RPL 双深度 G1 行走策略
+
+此目录采用 Amazon FAR 的 RPL 蒸馏学生 `rpl_holosoma_model_19999.onnx`。下载自提交 `1ca0250ba3745381cfbfb2b72ebcf55e995076da`。作者同时公开原始学生和楼梯上行、下行、横坡等四个教师。论文报告双向走楼梯、斜坡和踏石的真机实验，包括 20° 坡面和携带 2 kg 负载。[上游代码与权重](https://github.com/amazon-far/RPL/tree/1ca0250ba3745381cfbfb2b72ebcf55e995076da) · [作者论文与实验](https://rpl-humanoid.github.io/)
+
+本地接口为 `public_round2.g1_sim.G1Sim`。载入项目共用的宇树官方 29 轴模型，物理频率 500 Hz，策略频率 50 Hz。在身体坐标系下输入前进、侧移和偏航角速度，输出 29 维关节位置目标。双相机固定在躯干，视角和安装姿态取自 RPL 的 MuJoCo XML。CPU 射线同时观测地面和本体，取得光轴深度，按作者参数将 0.1–2.0 m 映射到 −0.5–0.5。每 5 个控制周期更新一次并延迟 1 个深度帧，保留最近两帧。240×135 至 48×27 的缩放比正好为 5，直接在目标像素对应的源图中心采样。在平地初始姿态，用 MuJoCo 原分辨率深度渲染和 OpenCV 双三次缩小作对照，两个视角的归一化平均绝对差分别为 0.000560 和 0.000555。[上游相机配置](https://github.com/amazon-far/RPL/blob/1ca0250ba3745381cfbfb2b72ebcf55e995076da/rpl_sim2sim/assets/g1_29dof_freebase.xml) · [深度处理](https://github.com/amazon-far/RPL/blob/1ca0250ba3745381cfbfb2b72ebcf55e995076da/rpl_sim2sim/image_server.py) · [推理配置](https://github.com/amazon-far/RPL/blob/1ca0250ba3745381cfbfb2b72ebcf55e995076da/rpl_sim2sim/inference_presets.py)
+
+执行 `python public_round2/check_development.py` 可重复开发对照。平地 10 s，指令 0.45 m/s，后 8 s 实测沿初始朝向平均速度，RPL 为 0.394 m/s，原 command01 为 0.362 m/s。三级台阶两个种子 RPL 2/2，command01 0/2，四局均未跌倒。碎石种子 101 两者均通过。横坡种子 101 两者均越过横偏阈值，RPL 最大横偏 1.146 m。详情见 `development_comparison.json`。这些是相同开发场景的配对结果。
+
+同轮还核对了 ETH Watch Your Step，作者确实提供了 G1 策略与落脚预测器 checkpoint，默认评估依赖 Isaac Lab 的观测流程。SunnyDeshpande 也提供 242 维带高度扫描的行走 ONNX，作者公开的硬件验证限于平地。mjlab 发布了 G1 粗糙地形任务配置。[ETH 权重](https://github.com/leggedrobotics/foothold-prediction-model/tree/20009c33639a55c100c21e0c4747bec13b22f161/demo) · [SunnyDeshpande](https://github.com/SunnyDeshpande/visuomotor-rl-humanoid-locomotion/tree/342e36f47ab074b8317d75c97b38ab56f98bd26c) · [mjlab 地形配置](https://github.com/mujocolab/mjlab/blob/main/src/mjlab/tasks/velocity/config/g1/env_cfgs.py)

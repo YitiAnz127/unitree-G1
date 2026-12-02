@@ -1,0 +1,5 @@
+{
+  "format": "g1-feedback-v1",
+  "actor": "../../public_round2/rpl_holosoma_model_19999.onnx",
+  "motion_feedback": "rpl_adaptive/adaptive.npz"
+}

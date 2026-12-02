@@ -1,0 +1,3647 @@
+{
+  "method": "paired mixed-task gate calibration",
+  "base": "runs/round2/proprio_feedback.json",
+  "gate_names": [
+    "floor",
+    "ceiling",
+    "roll_gain",
+    "velocity_error_gain",
+    "command_slew_attenuation"
+  ],
+  "screen_seeds": {
+    "navigation": [
+      44711
+    ],
+    "rough": [
+      45139
+    ],
+    "loaded": [
+      46751
+    ]
+  },
+  "validation_seeds": {
+    "navigation": [
+      70117,
+      73681,
+      79187
+    ],
+    "rough": [
+      70901,
+      74821,
+      78259
+    ],
+    "loaded": [
+      71429,
+      75331,
+      79903
+    ]
+  },
+  "selection": "Guarded navigation and load success, then rough falls, rough passes and continuous tracking.",
+  "gates": {
+    "brake_only": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "quarter": [
+      0.25,
+      0.25,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "half": [
+      0.5,
+      0.5,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "three_quarters": [
+      0.75,
+      0.75,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "full": [
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gentle": [
+      0.1,
+      0.8,
+      4.0,
+      2.0,
+      4.0
+    ],
+    "broad": [
+      0.2,
+      1.0,
+      7.0,
+      4.0,
+      3.0
+    ],
+    "posture": [
+      0.1,
+      1.0,
+      11.0,
+      1.0,
+      5.0
+    ],
+    "tracking": [
+      0.1,
+      1.0,
+      2.0,
+      6.0,
+      6.0
+    ],
+    "refined": [
+      0.875,
+      0.875,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "refinement_parents": [
+    "full",
+    "three_quarters"
+  ],
+  "screen": {
+    "brake_only": {
+      "summary": {
+        "navigation": {
+          "n": 8,
+          "passed": 8,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "rough": {
+          "n": 3,
+          "passed": 1,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 0.6852525703068677
+        },
+        "loaded": {
+          "n": 2,
+          "passed": 2,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "min_loaded_torque_margin": 1.0
+      },
+      "episodes": [
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 45139,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.2896332469732266,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 45139,
+          "passed": false,
+          "fallen": false,
+          "unsafe": false,
+          "score": -1.1880354629247765,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 45139,
+          "passed": false,
+          "fallen": false,
+          "unsafe": false,
+          "score": -0.045840073127846825,
+          "torque_margin": null
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 46751,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 46751,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        }
+      ]
+    },
+    "quarter": {
+      "summary": {
+        "navigation": {
+          "n": 8,
+          "passed": 8,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "rough": {
+          "n": 3,
+          "passed": 2,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 2.2514606284413374
+        },
+        "loaded": {
+          "n": 2,
+          "passed": 2,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "min_loaded_torque_margin": 1.0
+      },
+      "episodes": [
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 45139,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.716585395670444,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 45139,
+          "passed": false,
+          "fallen": false,
+          "unsafe": false,
+          "score": -0.3560120941522584,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 45139,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.3938085838058254,
+          "torque_margin": null
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 46751,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 46751,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        }
+      ]
+    },
+    "half": {
+      "summary": {
+        "navigation": {
+          "n": 8,
+          "passed": 8,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "rough": {
+          "n": 3,
+          "passed": 3,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 3.6020558904454894
+        },
+        "loaded": {
+          "n": 2,
+          "passed": 2,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "min_loaded_torque_margin": 1.0
+      },
+      "episodes": [
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 45139,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.7927833540686486,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 45139,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 2.9656350698129987,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 45139,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 4.047749247454821,
+          "torque_margin": null
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 46751,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 46751,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        }
+      ]
+    },
+    "three_quarters": {
+      "summary": {
+        "navigation": {
+          "n": 8,
+          "passed": 8,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "rough": {
+          "n": 3,
+          "passed": 3,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 3.7728095575040057
+        },
+        "loaded": {
+          "n": 2,
+          "passed": 2,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "min_loaded_torque_margin": 1.0
+      },
+      "episodes": [
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 45139,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.8571463030493294,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 45139,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.2614777520035347,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 45139,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 4.1998046174591535,
+          "torque_margin": null
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 46751,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 46751,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        }
+      ]
+    },
+    "full": {
+      "summary": {
+        "navigation": {
+          "n": 8,
+          "passed": 8,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "rough": {
+          "n": 3,
+          "passed": 3,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 3.823765492714171
+        },
+        "loaded": {
+          "n": 2,
+          "passed": 2,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "min_loaded_torque_margin": 1.0
+      },
+      "episodes": [
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 45139,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 4.027169898937481,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 45139,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.420132400644343,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 45139,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 4.023994178560688,
+          "torque_margin": null
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 46751,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 46751,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        }
+      ]
+    },
+    "gentle": {
+      "summary": {
+        "navigation": {
+          "n": 8,
+          "passed": 8,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "rough": {
+          "n": 3,
+          "passed": 2,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 2.3587249375991752
+        },
+        "loaded": {
+          "n": 2,
+          "passed": 2,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "min_loaded_torque_margin": 1.0
+      },
+      "episodes": [
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 45139,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.6585370831054953,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 45139,
+          "passed": false,
+          "fallen": false,
+          "unsafe": false,
+          "score": -0.11154327877298525,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 45139,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.5291810084650153,
+          "torque_margin": null
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 46751,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 46751,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        }
+      ]
+    },
+    "broad": {
+      "summary": {
+        "navigation": {
+          "n": 8,
+          "passed": 8,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "rough": {
+          "n": 3,
+          "passed": 3,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 3.74102951108483
+        },
+        "loaded": {
+          "n": 2,
+          "passed": 2,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "min_loaded_torque_margin": 1.0
+      },
+      "episodes": [
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 45139,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.8942158031035263,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 45139,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.2270085916927647,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 45139,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 4.101864138458199,
+          "torque_margin": null
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 46751,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 46751,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        }
+      ]
+    },
+    "posture": {
+      "summary": {
+        "navigation": {
+          "n": 8,
+          "passed": 8,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "rough": {
+          "n": 3,
+          "passed": 2,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 2.4849570243800887
+        },
+        "loaded": {
+          "n": 2,
+          "passed": 2,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "min_loaded_torque_margin": 1.0
+      },
+      "episodes": [
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 45139,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.7825454727575183,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 45139,
+          "passed": false,
+          "fallen": false,
+          "unsafe": false,
+          "score": 0.11318144327865975,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 45139,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.5591441571040874,
+          "torque_margin": null
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 46751,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 46751,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        }
+      ]
+    },
+    "tracking": {
+      "summary": {
+        "navigation": {
+          "n": 8,
+          "passed": 7,
+          "fallen": 1,
+          "unsafe": 1,
+          "score": 0.96875
+        },
+        "rough": {
+          "n": 3,
+          "passed": 3,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 3.698167909004258
+        },
+        "loaded": {
+          "n": 2,
+          "passed": 2,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "min_loaded_torque_margin": 1.0
+      },
+      "episodes": [
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 44711,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 44711,
+          "passed": false,
+          "fallen": true,
+          "unsafe": true,
+          "score": 0.75,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 45139,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.8605347928108795,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 45139,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.197851811319162,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 45139,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 4.0361171228827315,
+          "torque_margin": null
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 46751,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 46751,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        }
+      ]
+    }
+  },
+  "finalists": [
+    "full",
+    "three_quarters",
+    "broad",
+    "refined",
+    "brake_only"
+  ],
+  "validation": {
+    "full": {
+      "summary": {
+        "navigation": {
+          "n": 24,
+          "passed": 24,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "rough": {
+          "n": 9,
+          "passed": 9,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 3.733970810847613
+        },
+        "loaded": {
+          "n": 6,
+          "passed": 6,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "min_loaded_torque_margin": 1.0
+      },
+      "episodes": [
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 70901,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 4.164590924263388,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 70901,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.1212931961458814,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 70901,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.9354942061055396,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 74821,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 4.113354303271759,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 74821,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.3424480745976934,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 74821,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.441286302266502,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 78259,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 4.0572398484493695,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 78259,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.3903030328711465,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 78259,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 4.039727409657238,
+          "torque_margin": null
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 71429,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 71429,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 75331,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 75331,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 79903,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 79903,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        }
+      ]
+    },
+    "three_quarters": {
+      "summary": {
+        "navigation": {
+          "n": 24,
+          "passed": 24,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "rough": {
+          "n": 9,
+          "passed": 8,
+          "fallen": 1,
+          "unsafe": 1,
+          "score": 2.4148186246825922
+        },
+        "loaded": {
+          "n": 6,
+          "passed": 6,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "min_loaded_torque_margin": 1.0
+      },
+      "episodes": [
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 70901,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 4.006432671584529,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 70901,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.0858350647044537,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 70901,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.7058373491167087,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 74821,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 4.005703331039299,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 74821,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.2100404972208127,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 74821,
+          "passed": false,
+          "fallen": true,
+          "unsafe": true,
+          "score": -7.721834720805564,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 78259,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 4.073863426633685,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 78259,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.3399205018278377,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 78259,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 4.027569500821566,
+          "torque_margin": null
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 71429,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 71429,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 75331,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 75331,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 79903,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 79903,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        }
+      ]
+    },
+    "broad": {
+      "summary": {
+        "navigation": {
+          "n": 24,
+          "passed": 24,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "rough": {
+          "n": 9,
+          "passed": 9,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 3.634561372993121
+        },
+        "loaded": {
+          "n": 6,
+          "passed": 6,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "min_loaded_torque_margin": 1.0
+      },
+      "episodes": [
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 70901,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.8665247107920124,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 70901,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.0399825838810424,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 70901,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.8720594773395214,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 74821,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.9216106816191045,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 74821,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.1854438000897956,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 74821,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.4058607546128448,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 78259,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 4.1040571102065835,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 78259,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.3264405715582726,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 78259,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.989072666838914,
+          "torque_margin": null
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 71429,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 71429,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 75331,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 75331,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 79903,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 79903,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        }
+      ]
+    },
+    "refined": {
+      "summary": {
+        "navigation": {
+          "n": 24,
+          "passed": 24,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "rough": {
+          "n": 9,
+          "passed": 8,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 3.3038200788817367
+        },
+        "loaded": {
+          "n": 6,
+          "passed": 6,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "min_loaded_torque_margin": 1.0
+      },
+      "episodes": [
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 70901,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 4.126048635140728,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 70901,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.1089510488630783,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 70901,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.7282057065761043,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 74821,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 4.061290285931344,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 74821,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.302285865395272,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 74821,
+          "passed": false,
+          "fallen": false,
+          "unsafe": false,
+          "score": 0.13603092128452365,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 78259,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 4.046389613686031,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 78259,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.3734594010576804,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 78259,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.8517192320008715,
+          "torque_margin": null
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 71429,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 71429,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 75331,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 75331,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 79903,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 79903,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        }
+      ]
+    },
+    "brake_only": {
+      "summary": {
+        "navigation": {
+          "n": 24,
+          "passed": 24,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "rough": {
+          "n": 9,
+          "passed": 3,
+          "fallen": 1,
+          "unsafe": 1,
+          "score": -0.05498475412075231
+        },
+        "loaded": {
+          "n": 6,
+          "passed": 6,
+          "fallen": 0,
+          "unsafe": 0,
+          "score": 1.0
+        },
+        "min_loaded_torque_margin": 1.0
+      },
+      "episodes": [
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 70117,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 73681,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "indoor",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "threshold",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "sidewalk",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "ramp",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "curb",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "pedestrian",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "edge",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "navigation",
+          "case": "depth_loss",
+          "seed": 79187,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 70901,
+          "passed": false,
+          "fallen": false,
+          "unsafe": false,
+          "score": -0.4575101068999976,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 70901,
+          "passed": false,
+          "fallen": false,
+          "unsafe": false,
+          "score": -1.8711457525831698,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 70901,
+          "passed": false,
+          "fallen": false,
+          "unsafe": false,
+          "score": 0.3378930315305355,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 74821,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.3943437688606934,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 74821,
+          "passed": false,
+          "fallen": false,
+          "unsafe": false,
+          "score": -1.281416034639248,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 74821,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.3386600130028636,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "gravel",
+          "seed": 78259,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 3.4227232894924087,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "cross_slope",
+          "seed": 78259,
+          "passed": false,
+          "fallen": true,
+          "unsafe": true,
+          "score": -7.678822529639481,
+          "torque_margin": null
+        },
+        {
+          "panel": "rough",
+          "case": "stairs",
+          "seed": 78259,
+          "passed": false,
+          "fallen": false,
+          "unsafe": false,
+          "score": 0.30041153378862484,
+          "torque_margin": null
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 71429,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 71429,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 75331,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 75331,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "curb",
+          "seed": 79903,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        },
+        {
+          "panel": "loaded",
+          "case": "depth_loss",
+          "seed": 79903,
+          "passed": true,
+          "fallen": false,
+          "unsafe": false,
+          "score": 1.0,
+          "torque_margin": 1.0
+        }
+      ]
+    }
+  },
+  "selected": "full",
+  "validation_order": [
+    "full",
+    "broad",
+    "refined",
+    "three_quarters",
+    "brake_only"
+  ]
+}
