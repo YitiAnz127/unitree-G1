@@ -75,7 +75,11 @@ def collect(task):
     else:
         xml,z0,_,geometry,_ = surface(kind,seed)
         slope = math.radians(geometry.get("slope_deg",0.))
-    sim = G1Sim(xml,base)
+    if Path(base).suffix == ".json":
+        from policy_runtime import simulator_type
+        sim = simulator_type(base)(terrain_xml=xml, policy_path=base)
+    else:
+        sim = G1Sim(xml,base)
     if expanded:
         start_yaw = rng.uniform(-.65,.65)
         x0,y0 = rng.uniform(-.22,.10),rng.uniform(-.20,.20)
@@ -113,7 +117,8 @@ def collect(task):
     return seed,kind,np.asarray(states,np.float32).reshape(-1,len(FEATURES)),np.asarray(labels,np.float32)
 
 
-def fit(train,valid,device,epochs,log_path=None,batch_size=512,expanded=False):
+def fit(train,valid,device,epochs,log_path=None,batch_size=512,expanded=False,
+        warm_start=None,learning_rate=.002,cosine=False):
     import torch
     from torch import nn
     torch.manual_seed(10987)
@@ -136,11 +141,24 @@ def fit(train,valid,device,epochs,log_path=None,batch_size=512,expanded=False):
     hidden=(48,24) if expanded else (32,16)
     model = nn.Sequential(nn.Linear(len(FEATURES),hidden[0]),nn.Tanh(),
                           nn.Linear(*hidden),nn.Tanh(),nn.Linear(hidden[1],1),nn.Tanh()).to(device)
-    opt = torch.optim.AdamW(model.parameters(),lr=.002,weight_decay=1.e-3)
+    if warm_start:
+        # Express the previous network in the new split's normalization coordinates.
+        with np.load(warm_start, allow_pickle=False) as old, torch.no_grad():
+            if not np.array_equal(old["features"], FEATURES):
+                raise ValueError("Warm-start feature order mismatch")
+            for i,layer in enumerate((model[0],model[2],model[4])):
+                w,b=old[f"w{i}"],old[f"b{i}"]
+                if i==0:
+                    b=b+((mean-old["mean"])/old["std"])@w
+                    w=(std/old["std"])[:,None]*w
+                layer.weight.copy_(torch.as_tensor(w.T,device=device))
+                layer.bias.copy_(torch.as_tensor(b,device=device))
+    opt = torch.optim.AdamW(model.parameters(),lr=learning_rate,weight_decay=1.e-3)
+    scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(opt, epochs, eta_min=learning_rate*.045) if cosine else None
     best, best_epoch, best_score, history = None, 0, math.inf, []
-    for epoch in range(epochs):
+    for epoch in range(0 if warm_start else 1,epochs+1):
         model.train()
-        for ids in torch.randperm(len(tx),device=device).split(batch_size):
+        for ids in (torch.randperm(len(tx),device=device).split(batch_size) if epoch else ()):
             opt.zero_grad(set_to_none=True)
             loss = nn.functional.smooth_l1_loss(model(tx[ids]),ty[ids],beta=.18)
             loss.backward()
@@ -155,18 +173,20 @@ def fit(train,valid,device,epochs,log_path=None,batch_size=512,expanded=False):
             train_loss=float(nn.functional.smooth_l1_loss(model(tx),ty,beta=.18))
             val_loss=float(nn.functional.smooth_l1_loss(vpred,vy,beta=.18))
         score=.5*(val+cross_mae) if expanded else val
-        row={"epoch":epoch+1,"training_loss":train_loss,"validation_loss":val_loss,
+        row={"epoch":epoch,"training_loss":train_loss,"validation_loss":val_loss,"lr":opt.param_groups[0]["lr"],
              "validation_mae_rad":val,"validation_cross_slope_mae_rad":cross_mae,"selection_score_rad":score}
         history.append(row)
         if log_path:
             with log_path.open("a",encoding="utf8") as stream:
                 stream.write(json.dumps(row,allow_nan=False)+"\n")
         if score < best_score:
-            best_score,best_epoch = score,epoch+1
+            best_score,best_epoch = score,epoch
             best = {k:v.detach().cpu().clone() for k,v in model.state_dict().items()}
-        if (epoch+1)%25==0 or epoch==0:
-            print(f"epoch {epoch+1}/{epochs}: train {train_loss:.5f}, validation {val_loss:.5f}, "
+        if epoch%25==0 or epoch==1:
+            print(f"epoch {epoch}/{epochs}: train {train_loss:.5f}, validation {val_loss:.5f}, "
                   f"cross-slope MAE {math.degrees(cross_mae):.3f} deg, best epoch {best_epoch}",flush=True)
+        if scheduler and epoch:
+            scheduler.step()
     model.load_state_dict(best)
     weights = {"mean":mean,"std":std}
     for i,layer in enumerate((model[0],model[2],model[4])):
@@ -181,8 +201,8 @@ def fit(train,valid,device,epochs,log_path=None,batch_size=512,expanded=False):
                "training_episodes":len(train),"validation_episodes":len(valid),
                "validation_cross_slope_rows":int(cross_mask.sum()),"hidden":hidden,
                "loss":"SmoothL1(beta=0.18), target normalized by 0.17 rad",
-               "epoch_history":history,"best_metrics":history[best_epoch-1],
-               "validation_mae_rad":history[best_epoch-1]["validation_mae_rad"],
+               "epoch_history":history,"best_metrics":next(r for r in history if r["epoch"]==best_epoch),
+               "validation_mae_rad":next(r["validation_mae_rad"] for r in history if r["epoch"]==best_epoch),
                "validation_mae_by_epoch_rad":[row["validation_mae_rad"] for row in history],
                "slope_sign_accuracy":float(np.mean(pp[sloped]*truth[sloped]>0)),
                "zero_slope_false_active_fraction":float(np.mean(np.abs(pp[flat])>DEADBAND)),
@@ -357,6 +377,12 @@ def main():
     p.add_argument("--validation-start",type=int)
     p.add_argument("--batch-size",type=int,default=512)
     p.add_argument("--base",type=Path,default=BASE)
+    p.add_argument("--collector-policy",type=Path,help="Use this deployed controller for two of every three blocks of layouts")
+    p.add_argument("--warm-start",type=Path)
+    p.add_argument("--lr",type=float,default=.002)
+    p.add_argument("--cosine",action="store_true")
+    p.add_argument("--save-data",action="store_true")
+    p.add_argument("--gain-seed-offset",type=int,default=0)
     args=p.parse_args()
     expanded=args.protocol=="expanded"
     for key,new,old in [("epochs",210,75),("train_episodes",432,54),("validation_episodes",96,18),
@@ -379,7 +405,9 @@ def main():
     with ProcessPoolExecutor(max_workers=args.workers,mp_context=mp.get_context("spawn")) as pool:
         def gather(start,n):
             kinds=EXPANDED_KINDS if expanded else KINDS
-            jobs=[(start+i,kinds[i%len(kinds)],args.base,args.protocol) for i in range(n)]
+            jobs=[(start+i,kinds[i%len(kinds)],
+                   args.collector_policy if args.collector_policy and (i//len(kinds))%3!=0 else args.base,
+                   args.protocol) for i in range(n)]
             rows=[]
             for row in pool.map(collect,jobs):
                 rows.append(row)
@@ -388,8 +416,21 @@ def main():
             return rows
         train=gather(args.train_start,args.train_episodes)
         valid=gather(args.validation_start,args.validation_episodes)
+        if args.save_data:
+            from export_datasets_v3 import stage_shards
+            folder=args.out/"data"
+            folder.mkdir()
+            schema={"features":FEATURES.tolist(),"label":"body transverse ground angle in radians",
+                    "on_policy_recipe":str(args.collector_policy) if args.collector_policy else None,
+                    "sampler":"Two of each three full terrain blocks use the deployed controller when supplied."}
+            for split,rows in (("train",train),("validation",valid)):
+                groups=[(i,r[1],r[0],len(r[3])) for i,r in enumerate(rows)]
+                schema[split]=stage_shards(folder,split,np.concatenate([r[2] for r in rows]),
+                                             np.concatenate([r[3] for r in rows]),groups,32_000_000)
+            (folder/"manifest.json").write_text(json.dumps(schema,indent=2),encoding="utf8")
         print("samples:",sum(len(r[2]) for r in train),"training,",sum(len(r[2]) for r in valid),"validation",flush=True)
-        weights,metrics=fit(train,valid,device,args.epochs,args.out/"epochs.jsonl",args.batch_size,expanded)
+        weights,metrics=fit(train,valid,device,args.epochs,args.out/"epochs.jsonl",args.batch_size,expanded,
+                            args.warm_start,args.lr,args.cosine)
         np.savez_compressed(args.out/"slope_estimator.npz",**weights,features=FEATURES,
                             angle_limit_rad=ANGLE_LIMIT,deadband_rad=DEADBAND)
         print("held-out estimator MAE (degrees)",math.degrees(metrics["validation_mae_rad"]),flush=True)
@@ -406,15 +447,15 @@ def main():
         (args.out/"estimator_metrics.json").write_text(json.dumps(metrics,indent=2,allow_nan=False),encoding="utf8")
         gains=[(0.,0.),(.8,0.),(1.6,0.),(2.4,0.),(.8,.9),(.8,-.9),(1.6,.9),(1.6,-.9),
                (0.,.9),(0.,-.9),(-.8,0.)]
-        selection=panel(6200100)
-        validation=panel(6300100)
+        selection=panel(6200100+args.gain_seed_offset)
+        validation=panel(6300100+args.gain_seed_offset)
         if expanded:
             # Round two's 0.9 yaw gain reduced lateral error but still exceeded the
             # lane limit; compare stronger yaw corrections in both gain dimensions.
             gains=[(0.,0.),(0.,.9),(.8,.9),(1.6,.9),(0.,1.4),(.8,1.4),(1.6,1.4),
                    (0.,2.),(.8,2.),(1.6,2.),(2.4,1.4),(2.4,2.)]
-            selection=panel(6210100,per_sign=3)
-            validation=panel(6310100,per_sign=3,controls=2)
+            selection=panel(6210100+args.gain_seed_offset,per_sign=3)
+            validation=panel(6310100+args.gain_seed_offset,per_sign=3,controls=2)
         if (train_ids|valid_ids) & {seed for _,seed in selection+validation}:
             raise ValueError("Supervised and physical panel layout seeds overlap")
         results_dir=args.out.resolve()
@@ -444,6 +485,9 @@ def main():
     if delta>1.e-5:
         raise RuntimeError(f"Failed zero-command parity: {delta}")
     report={"base":str(args.base),"base_sha256":hashlib.sha256(args.base.read_bytes()).hexdigest(),
+            "collector_policy":str(args.collector_policy) if args.collector_policy else None,
+            "warm_start":str(args.warm_start) if args.warm_start else None,
+            "learning_rate":args.lr,"cosine":args.cosine,"gain_seed_offset":args.gain_seed_offset,
             "protocol":args.protocol,"epochs":args.epochs,"batch_size":args.batch_size,
             "candidate_gait_gains_vy_wz":nonzero["gains_vy_wz"],
             "selected_is_previous_base":not bool(np.any(selected["gains_vy_wz"])),

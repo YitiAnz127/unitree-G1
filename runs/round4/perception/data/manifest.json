@@ -1,0 +1,60 @@
+{
+  "train": {
+    "rows": 912000,
+    "layouts": 1200,
+    "features": [
+      5
+    ],
+    "label_shape": [
+      2
+    ],
+    "x_dtype": "float32",
+    "y_dtype": "uint8",
+    "shards": [
+      {
+        "file": "train-000.npz",
+        "bytes": 11388527,
+        "sha256": "7428141527bc9482cd6531f072493c16b091827c07cb4682ea826f2dde71411c",
+        "rows": [
+          0,
+          912000
+        ],
+        "layouts": [
+          0,
+          1200
+        ]
+      }
+    ],
+    "split_seed": 481203,
+    "views_per_scene": 40
+  },
+  "validation": {
+    "rows": 182400,
+    "layouts": 240,
+    "features": [
+      5
+    ],
+    "label_shape": [
+      2
+    ],
+    "x_dtype": "float32",
+    "y_dtype": "uint8",
+    "shards": [
+      {
+        "file": "validation-000.npz",
+        "bytes": 2242698,
+        "sha256": "e70cfb23cc9823f76cdf92cd63cba1dd4e8c2b7b0014b7efab61dd0ca232282b",
+        "rows": [
+          0,
+          182400
+        ],
+        "layouts": [
+          0,
+          240
+        ]
+      }
+    ],
+    "split_seed": 511990,
+    "views_per_scene": 40
+  }
+}

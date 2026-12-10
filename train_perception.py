@@ -131,6 +131,8 @@ def main():
     parser.add_argument('--validation-scenes', type=int, default=0)
     parser.add_argument('--warm-start', type=Path)
     parser.add_argument('--cosine', action='store_true')
+    parser.add_argument('--lr', type=float, default=.002)
+    parser.add_argument('--save-data', action='store_true', help='Archive the actual sampled train/validation arrays')
     args = parser.parse_args()
     if args.scenes < 5 or args.views < 1 or args.epochs < 1:
         parser.error('need at least five scenes and positive views and epochs')
@@ -139,8 +141,22 @@ def main():
     if device.type == 'cuda' and not torch.cuda.is_available():
         raise RuntimeError('Requested CUDA training but CUDA is unavailable')
     torch.set_num_threads(1)
-    args.out.mkdir(parents=True, exist_ok=True)
+    args.out.mkdir(parents=True, exist_ok=not args.save_data)
     train = sample_data(args.seed, args.scenes, args.views)
+    datasets = {}
+    if args.save_data:
+        from export_datasets_v3 import stage_shards
+        data_dir = args.out / 'data'
+        data_dir.mkdir()
+
+        def archive(split, seed, scenes, sample):
+            count = args.views * len(SECTOR_ANGLES)
+            groups = [(i, TERRAINS[i % len(TERRAINS)], None, count) for i in range(scenes)]
+            desc = stage_shards(data_dir, split, sample[0], sample[1].astype(np.uint8), groups, 32_000_000)
+            desc.update(split_seed=seed, views_per_scene=args.views)
+            datasets[split] = desc
+
+        archive('train', args.seed, args.scenes, train)
     rays = torch.from_numpy(train[0]).to(device)
     labels = torch.from_numpy(train[1]).to(device)
     model = make_network().to(device)
@@ -154,10 +170,19 @@ def main():
     if args.validation_scenes:
         valid = sample_data(validation_seed, args.validation_scenes, args.views)
         validation = tuple(torch.from_numpy(a).to(device) for a in valid[:2])
-    optimizer = torch.optim.AdamW(model.parameters(), lr=0.002, weight_decay=1e-4)
+        if args.save_data:
+            archive('validation', validation_seed, args.validation_scenes, valid)
+    if args.save_data:
+        (data_dir/'manifest.json').write_text(json.dumps(datasets,indent=2),encoding='utf8')
+    optimizer = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=1e-4)
     scheduler = (torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, args.epochs, eta_min=.00008)
                  if args.cosine else None)
     history, best_state, best_epoch, best_loss = [], None, 0, float("inf")
+    if args.warm_start and validation is not None and args.save_data:
+        with torch.inference_mode():
+            best_loss = float(F.binary_cross_entropy_with_logits(model.logits(validation[0]),validation[1]))
+        best_state = {k:v.detach().cpu().clone() for k,v in model.state_dict().items()}
+    initial_validation_bce = best_loss if np.isfinite(best_loss) else None
     print(f'{len(rays)} labelled training sectors on {device}', flush=True)
     for epoch in range(args.epochs):
         total = torch.zeros((),device=device)
@@ -192,6 +217,7 @@ def main():
                   validation_seed=validation_seed,validation_scenes=args.validation_scenes,
                   selected_epoch=best_epoch if best_state is not None else args.epochs,
                   warm_start=args.warm_start.name if args.warm_start else None, history=history,
+                  initial_validation_bce=initial_validation_bce,learning_rate=args.lr,
                   test_scenes=test_scenes, views_per_scene=args.views, epochs=args.epochs,
                   training_sectors=len(rays), test_sectors=len(test[0]), device=str(device),
                   torch_version=str(torch.__version__), mujoco_version=mujoco.__version__,

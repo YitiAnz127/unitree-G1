@@ -1,0 +1,87 @@
+{
+  "features": [
+    29,
+    30,
+    31,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    95,
+    96,
+    97
+  ],
+  "label": "body transverse ground angle in radians",
+  "on_policy_recipe": "runs/round3/release/gait.json",
+  "sampler": "Two of each three full terrain blocks use the deployed controller when supplied.",
+  "train": {
+    "rows": 128153,
+    "layouts": 1008,
+    "features": [
+      30
+    ],
+    "label_shape": [],
+    "x_dtype": "float32",
+    "y_dtype": "float32",
+    "shards": [
+      {
+        "file": "train-000.npz",
+        "bytes": 14759741,
+        "sha256": "437e16289115c4d28c5922a084a4fff4e0effe4dc29329beaafab85db9615cfd",
+        "rows": [
+          0,
+          128153
+        ],
+        "layouts": [
+          0,
+          1008
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "rows": 27460,
+    "layouts": 216,
+    "features": [
+      30
+    ],
+    "label_shape": [],
+    "x_dtype": "float32",
+    "y_dtype": "float32",
+    "shards": [
+      {
+        "file": "validation-000.npz",
+        "bytes": 3164027,
+        "sha256": "037d5fab36205d0dc990bc2f69affc8b5b19f72ded23d866de06da926a22196a",
+        "rows": [
+          0,
+          27460
+        ],
+        "layouts": [
+          0,
+          216
+        ]
+      }
+    ]
+  }
+}
