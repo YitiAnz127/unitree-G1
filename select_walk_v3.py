@@ -5,11 +5,11 @@ from pathlib import Path
 from statistics import mean
 
 
-def summarize(folder):
+def summarize(folder, split="r3_selection"):
     panels = {}
     for panel in ("navigation", "rough", "transfer"):
         data = json.loads((folder / (panel + ".json")).read_text(encoding="utf8"))
-        if data["split"] != "r3_selection" or data["panel"] != panel:
+        if data["split"] != split or data["panel"] != panel:
             raise ValueError(f"Unexpected split or panel in {folder}/{panel}.json")
         panels[panel] = data["rows"]
     nav, rough, transfer = (panels[p] for p in ("navigation","rough","transfer"))
@@ -30,9 +30,10 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("folders",nargs="+",type=Path)
     p.add_argument("--out",type=Path,required=True)
+    p.add_argument("--split",choices=("r3_selection","r4_selection"),default="r3_selection")
     args=p.parse_args()
-    ranked=sorted([summarize(f) for f in args.folders],key=lambda row:row["rank"])
-    report={"split":"r3_selection","selected":ranked[0]["name"],"ranking":ranked}
+    ranked=sorted([summarize(f,args.split) for f in args.folders],key=lambda row:row["rank"])
+    report={"split":args.split,"selected":ranked[0]["name"],"ranking":ranked}
     args.out.write_text(json.dumps(report,indent=2),encoding="utf8")
     print(json.dumps(report))
 

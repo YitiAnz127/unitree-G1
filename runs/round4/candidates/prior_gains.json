@@ -1,0 +1,8 @@
+{
+  "format": "g1-feedback-v1",
+  "actor": "../proprio/prior_gains.onnx",
+  "motion_feedback": "../../round3/release/feedback.npz",
+  "braking": "../../round3/release/braking.json",
+  "navigator": "../../round3/release/navigator.json",
+  "perception": "../perception/perception.onnx"
+}

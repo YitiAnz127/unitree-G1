@@ -40,6 +40,9 @@ def save_recipe(folder, base, gate):
             return path.as_posix()
         return Path(os.path.relpath(path,folder)).as_posix()
     spec = dict(source, actor=reference(actor), braking=reference(brake),motion_feedback="adaptive.npz")
+    for key in ("navigator","perception","terrain_preview"):
+        if source.get(key) and Path(source[key]).is_absolute():
+            spec[key]=reference(Path(source[key]))
     policy = folder/"gait.json"
     policy.write_text(json.dumps(spec,indent=2),encoding="utf-8")
     return policy
@@ -48,6 +51,9 @@ def save_recipe(folder, base, gate):
 def read_source(path):
     path = path.resolve()
     spec = json.loads(path.read_text(encoding="utf-8"))
+    for key in ("navigator","perception","terrain_preview"):
+        if spec.get(key):
+            spec[key]=str((path.parent/spec[key]).resolve(strict=True))
     if spec.get("format")!="g1-feedback-v1" or not spec.get("braking") or not spec.get("motion_feedback"):
         raise ValueError("Expected a G1 controller recipe with a gait, braking and motion feedback")
     actor = (path.parent/spec["actor"]).resolve(strict=True)

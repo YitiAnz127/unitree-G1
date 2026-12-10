@@ -1,0 +1,13 @@
+{
+  "format": "g1-navigation-v3",
+  "controller": "range_feedback",
+  "parameters": {
+    "clearance_m": 0.4507024084706114,
+    "lateral_gain": 1.337234786397945,
+    "lateral_limit": 0.3778019272429164,
+    "near_speed": 0.2949352329610473,
+    "brake_lookahead": 0.8942588803940104,
+    "release_time": 0.25094014571190815,
+    "static_wait": 3.8
+  }
+}

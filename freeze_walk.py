@@ -17,7 +17,8 @@ def main():
     if spec.get("format")!="g1-feedback-v1":
         raise ValueError("Expected a G1 feedback-controller recipe")
     names={"actor":"gait.onnx","motion_feedback":"feedback.npz","braking":"braking.json",
-           "navigator":"navigator.json","perception":"perception.onnx"}
+           "navigator":"navigator.json","perception":"perception.onnx","terrain_preview":"preview.json",
+           "stride_feedback":"stride.json"}
     files={key:(source.parent/spec[key]).resolve(strict=True) for key in names if spec.get(key)}
     if not {"actor","navigator","perception"} <= files.keys():
         raise ValueError("Specify the actor, navigator and perception explicitly in the release recipe")

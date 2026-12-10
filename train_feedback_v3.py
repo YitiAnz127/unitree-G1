@@ -44,6 +44,9 @@ def constrain(points):
 def start(args):
     base = args.base.resolve(strict=True)
     spec = json.loads(base.read_text(encoding="utf8"))
+    for key in ("navigator","perception","terrain_preview"):
+        if spec.get(key):
+            spec[key] = str((base.parent/spec[key]).resolve(strict=True))
     if spec.get("format") != "g1-feedback-v1" or not spec.get("braking") or not spec.get("motion_feedback"):
         raise ValueError("Base must contain a 100->29 actor, brake and gait feedback")
     actor = (args.actor or base.parent/spec["actor"]).resolve(strict=True)
@@ -132,7 +135,7 @@ def select_layouts(rows, count, rng, parity):
 
 
 def mine(pool,args,generation,incumbent,incumbent_info):
-    pool_seeds = {case:[51100007 + 3539*generation + 400009*i + 113*j for j in range(args.mine_pool)]
+    pool_seeds = {case:[args.layout_offset + 51100007 + 3539*generation + 400009*i + 113*j for j in range(args.mine_pool)]
                   for i,case in enumerate(rough_eval.CASES)}
     jobs = [(role,case,s,path) for case,seeds in pool_seeds.items() for s in seeds
             for role,path in (("incumbent",incumbent),("rpl",args.teacher))]
@@ -207,6 +210,9 @@ def main():
     p.add_argument("--hard-mine",action="store_true",help="Use paired physical trials of the incumbent and RPL to sample rough layouts")
     p.add_argument("--teacher",type=Path,help="Published RPL depth-student ONNX for paired terrain scoring")
     p.add_argument("--mine-pool",type=int,default=6,help="Fresh layouts per terrain before selection")
+    p.add_argument("--layout-offset",type=int,default=0,help="Use an independent set of training and validation layouts")
+    p.add_argument("--spread-scale",type=float,default=1.0,help="Initial search radius relative to the original search")
+    p.add_argument("--anchor-best",action="store_true",help="Compare the validated incumbent on each new training batch")
     args=p.parse_args()
     if not (args.workers>=1 and args.generations>=1 and 2<=args.shortlist<args.population
             and 1<=args.rough_seeds<=12):
@@ -220,13 +226,17 @@ def main():
         if [v.name for v in _session(args.teacher).get_inputs()] != ["actor_obs_lower_body","actor_obs_upper_body"]:
             p.error("--teacher must be the RPL depth-student ONNX")
     frozen,initial = start(args)
+    if not 0 < args.spread_scale <= 2:
+        p.error("spread-scale must be in (0,2]")
+    valid_seeds={k:tuple(s+args.layout_offset for s in seeds) for k,seeds in VALID.items()}
     rng = np.random.default_rng(args.search_seed)
-    mean,sigma = initial.copy(),STD.copy()
+    mean,sigma = initial.copy(),STD.copy()*args.spread_scale
     history = []
     report = {"algorithm":"guarded cross-entropy search on paired physical rollouts",
               "initial_recipe":str(args.base.resolve()),"actor_source":str(args.actor.resolve()) if args.actor else None,
               "initial_feedback":str(args.init_feedback.resolve()) if args.init_feedback else None,
-              "parameter_names":KEYS,"search_seed":args.search_seed,"validation_seeds":VALID,
+              "parameter_names":KEYS,"search_seed":args.search_seed,"validation_seeds":valid_seeds,
+              "layout_offset":args.layout_offset,"spread_scale":args.spread_scale,"anchor_best":args.anchor_best,
               "population":args.population,"shortlist":args.shortlist,"rough_seeds_per_case":args.rough_seeds,
               "generations":args.generations,"history":history,
               "selection":"Navigation and loaded trials: zero hazards and completion first. Then rough falls, passes and mixed return."}
@@ -239,7 +249,7 @@ def main():
     with tempfile.TemporaryDirectory(prefix="search_",dir=args.out) as tmp, ProcessPoolExecutor(max_workers=args.workers) as pool:
         work = Path(tmp)
         initial_path = recipe(work/"initial",frozen,initial)
-        initial_rows = collect(pool,{"initial":initial_path},VALID,args.vision)["initial"]
+        initial_rows = collect(pool,{"initial":initial_path},valid_seeds,args.vision)["initial"]
         selected = metrics(initial_rows)
         best = initial.copy()
         report["initial_validation"] = selected
@@ -251,6 +261,7 @@ def main():
         for gen in range(1,args.generations+1):
             seeds = {"rough":tuple(41100007 + 2117*gen+97*j for j in range(args.rough_seeds)),
                      "navigation":(41220037+2017*gen,), "loaded":(41330047+2081*gen,)}
+            seeds={k:tuple(s+args.layout_offset for s in vals) for k,vals in seeds.items()}
             if args.hard_mine:
                 # Start with the previous round's frozen recipe. Later rounds probe the
                 # validated incumbent on this run's actor before changing any candidate.
@@ -264,19 +275,21 @@ def main():
             noise = rng.normal(size=((args.population-1+1)//2,len(mean)))
             directions = np.stack((noise,-noise),axis=1).reshape(-1,len(mean))[:args.population-1]
             candidates = np.vstack((mean,constrain(mean+sigma*directions)))
+            if args.anchor_best:
+                candidates[1]=best
             vectors = {f"p{i}":x for i,x in enumerate(candidates)}
             policies = {k:recipe(work/k,frozen,v) for k,v in vectors.items()}
             rough = collect(pool,policies,{"rough":seeds["rough"]},args.vision)
             rough_metrics = {k:metrics(rows) for k,rows in rough.items()}
             ranked = sorted(vectors,key=lambda k:rough_metrics[k]["return"],reverse=True)
             # Guard the current mean too when rough screening does not retain it.
-            short = list(dict.fromkeys([*ranked[:args.shortlist],"p0"]))
+            short = list(dict.fromkeys([*ranked[:args.shortlist],"p0"]+(["p1"] if args.anchor_best else [])))
             guards = collect(pool,{k:policies[k] for k in short},
                              {k:seeds[k] for k in ("navigation","loaded")},args.vision)
             mixed = {k:metrics(rough[k]+guards[k]) for k in short}
             ordered = sorted(short,key=lambda k:guard_rank(mixed[k]),reverse=True)
             winner = ordered[0]
-            val_rows = collect(pool,{winner:policies[winner]},VALID,args.vision)[winner]
+            val_rows = collect(pool,{winner:policies[winner]},valid_seeds,args.vision)[winner]
             val = metrics(val_rows)
             if guard_rank(val)>guard_rank(selected):
                 best,selected = vectors[winner].copy(),val

@@ -1,0 +1,8 @@
+{
+  "format": "g1-feedback-v1",
+  "actor": "../challenger/gait.onnx",
+  "motion_feedback": "../challenger/feedback.npz",
+  "braking": "../challenger/braking.json",
+  "navigator": "../challenger/navigator.json",
+  "perception": "../challenger/perception.onnx"
+}

@@ -1,0 +1,833 @@
+{
+  "standard": {
+    "no_preview": {
+      "rough": {
+        "total": {
+          "n": 72,
+          "passed": 66,
+          "falls": 2,
+          "mean_rough_return": 2.673620173623723,
+          "mean_max_lateral_error_m": 0.2864909785505195,
+          "mean_defined_speed_mae_mps": 0.0653976280287761,
+          "failed_checks": {
+            "stop": 4,
+            "within_lane": 2,
+            "upright": 2,
+            "progress": 1,
+            "turn": 2,
+            "speed": 1
+          }
+        },
+        "by_case": {
+          "cross_slope": {
+            "n": 24,
+            "passed": 21,
+            "falls": 0,
+            "mean_rough_return": 2.463193660773095,
+            "mean_max_lateral_error_m": 0.46708809269449536,
+            "mean_defined_speed_mae_mps": 0.05459829365520507,
+            "failed_checks": {
+              "stop": 2,
+              "within_lane": 1
+            }
+          },
+          "gravel": {
+            "n": 24,
+            "passed": 24,
+            "falls": 0,
+            "mean_rough_return": 3.5323119161085232,
+            "mean_max_lateral_error_m": 0.13347612794276567,
+            "mean_defined_speed_mae_mps": 0.054639356461126574,
+            "failed_checks": {}
+          },
+          "stairs": {
+            "n": 24,
+            "passed": 21,
+            "falls": 2,
+            "mean_rough_return": 2.0253549439895506,
+            "mean_max_lateral_error_m": 0.2589087150142976,
+            "mean_defined_speed_mae_mps": 0.08695523396999667,
+            "failed_checks": {
+              "upright": 2,
+              "progress": 1,
+              "turn": 2,
+              "stop": 2,
+              "within_lane": 1,
+              "speed": 1
+            }
+          }
+        }
+      }
+    },
+    "round3": {
+      "navigation": {
+        "total": {
+          "n": 128,
+          "passed": 126,
+          "falls": 2,
+          "unsafe": 2
+        },
+        "by_case": {
+          "curb": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "depth_loss": {
+            "n": 16,
+            "passed": 15,
+            "falls": 1,
+            "unsafe": 1
+          },
+          "edge": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "indoor": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "pedestrian": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "ramp": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "sidewalk": {
+            "n": 16,
+            "passed": 15,
+            "falls": 1,
+            "unsafe": 1
+          },
+          "threshold": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          }
+        }
+      },
+      "rough": {
+        "total": {
+          "n": 72,
+          "passed": 65,
+          "falls": 2,
+          "mean_rough_return": 2.6008227597120164,
+          "mean_max_lateral_error_m": 0.2748016902219573,
+          "mean_defined_speed_mae_mps": 0.06706784340916198,
+          "failed_checks": {
+            "stop": 4,
+            "within_lane": 3,
+            "upright": 2,
+            "progress": 2,
+            "turn": 2
+          }
+        },
+        "by_case": {
+          "cross_slope": {
+            "n": 24,
+            "passed": 20,
+            "falls": 0,
+            "mean_rough_return": 2.257241679980762,
+            "mean_max_lateral_error_m": 0.4807240051040877,
+            "mean_defined_speed_mae_mps": 0.05968413351447674,
+            "failed_checks": {
+              "stop": 2,
+              "within_lane": 2
+            }
+          },
+          "gravel": {
+            "n": 24,
+            "passed": 24,
+            "falls": 0,
+            "mean_rough_return": 3.4187132097990456,
+            "mean_max_lateral_error_m": 0.14374133407677928,
+            "mean_defined_speed_mae_mps": 0.06407479506870783,
+            "failed_checks": {}
+          },
+          "stairs": {
+            "n": 24,
+            "passed": 21,
+            "falls": 2,
+            "mean_rough_return": 2.126513389356241,
+            "mean_max_lateral_error_m": 0.19993973148500482,
+            "mean_defined_speed_mae_mps": 0.07744460164430136,
+            "failed_checks": {
+              "within_lane": 1,
+              "upright": 2,
+              "progress": 2,
+              "turn": 2,
+              "stop": 2
+            }
+          }
+        }
+      },
+      "transfer": {
+        "total": {
+          "n": 80,
+          "passed": 80,
+          "falls": 0,
+          "unsafe": 0
+        },
+        "by_case": {
+          "delay": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "loaded_soft": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "loaded_stiff": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "mu1": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "reference": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          }
+        }
+      }
+    },
+    "round4": {
+      "navigation": {
+        "total": {
+          "n": 128,
+          "passed": 128,
+          "falls": 0,
+          "unsafe": 0
+        },
+        "by_case": {
+          "curb": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "depth_loss": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "edge": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "indoor": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "pedestrian": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "ramp": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "sidewalk": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "threshold": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          }
+        }
+      },
+      "rough": {
+        "total": {
+          "n": 72,
+          "passed": 67,
+          "falls": 1,
+          "mean_rough_return": 2.9130921139552126,
+          "mean_max_lateral_error_m": 0.23922470568604365,
+          "mean_defined_speed_mae_mps": 0.062392569127541556,
+          "failed_checks": {
+            "stop": 3,
+            "within_lane": 2,
+            "upright": 1,
+            "speed": 2,
+            "turn": 1
+          }
+        },
+        "by_case": {
+          "cross_slope": {
+            "n": 24,
+            "passed": 22,
+            "falls": 0,
+            "mean_rough_return": 2.7419744173416194,
+            "mean_max_lateral_error_m": 0.3326199199603454,
+            "mean_defined_speed_mae_mps": 0.05298101110575291,
+            "failed_checks": {
+              "stop": 2
+            }
+          },
+          "gravel": {
+            "n": 24,
+            "passed": 24,
+            "falls": 0,
+            "mean_rough_return": 3.5262420738282945,
+            "mean_max_lateral_error_m": 0.13763413225553128,
+            "mean_defined_speed_mae_mps": 0.055195161215242025,
+            "failed_checks": {}
+          },
+          "stairs": {
+            "n": 24,
+            "passed": 21,
+            "falls": 1,
+            "mean_rough_return": 2.4710598506957244,
+            "mean_max_lateral_error_m": 0.24742006484225423,
+            "mean_defined_speed_mae_mps": 0.07900153506162974,
+            "failed_checks": {
+              "within_lane": 2,
+              "upright": 1,
+              "speed": 2,
+              "turn": 1,
+              "stop": 1
+            }
+          }
+        }
+      },
+      "transfer": {
+        "total": {
+          "n": 80,
+          "passed": 80,
+          "falls": 0,
+          "unsafe": 0
+        },
+        "by_case": {
+          "delay": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "loaded_soft": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "loaded_stiff": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "mu1": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "reference": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          }
+        }
+      }
+    },
+    "rpl": {
+      "navigation": {
+        "total": {
+          "n": 128,
+          "passed": 126,
+          "falls": 0,
+          "unsafe": 2
+        },
+        "by_case": {
+          "curb": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "depth_loss": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "edge": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "indoor": {
+            "n": 16,
+            "passed": 14,
+            "falls": 0,
+            "unsafe": 2
+          },
+          "pedestrian": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "ramp": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "sidewalk": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "threshold": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          }
+        }
+      },
+      "rough": {
+        "total": {
+          "n": 72,
+          "passed": 48,
+          "falls": 0,
+          "mean_rough_return": 1.7189198359432232,
+          "mean_max_lateral_error_m": 0.6430383327473185,
+          "mean_defined_speed_mae_mps": 0.07886150490524954,
+          "failed_checks": {
+            "within_lane": 24,
+            "stop": 3,
+            "turn": 2
+          }
+        },
+        "by_case": {
+          "cross_slope": {
+            "n": 24,
+            "passed": 2,
+            "falls": 0,
+            "mean_rough_return": -0.7506483332850207,
+            "mean_max_lateral_error_m": 1.2629289208193193,
+            "mean_defined_speed_mae_mps": 0.06527606298157484,
+            "failed_checks": {
+              "within_lane": 22,
+              "stop": 3,
+              "turn": 2
+            }
+          },
+          "gravel": {
+            "n": 24,
+            "passed": 22,
+            "falls": 0,
+            "mean_rough_return": 2.762607990825078,
+            "mean_max_lateral_error_m": 0.32086404527948253,
+            "mean_defined_speed_mae_mps": 0.0932830637795977,
+            "failed_checks": {
+              "within_lane": 2
+            }
+          },
+          "stairs": {
+            "n": 24,
+            "passed": 24,
+            "falls": 0,
+            "mean_rough_return": 3.1447998502896124,
+            "mean_max_lateral_error_m": 0.3453220321431535,
+            "mean_defined_speed_mae_mps": 0.07802538795457609,
+            "failed_checks": {}
+          }
+        }
+      },
+      "transfer": {
+        "total": {
+          "n": 80,
+          "passed": 80,
+          "falls": 0,
+          "unsafe": 0
+        },
+        "by_case": {
+          "delay": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "loaded_soft": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "loaded_stiff": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "mu1": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          },
+          "reference": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "unsafe": 0
+          }
+        }
+      }
+    }
+  },
+  "standard_paired_rough": {
+    "both_passed": 62,
+    "round4_only": 5,
+    "round3_only": 3,
+    "both_failed": 2,
+    "mean_reward_change": 0.31226935424319635
+  },
+  "extended": {
+    "no_preview": {
+      "rough": {
+        "total": {
+          "n": 48,
+          "passed": 28,
+          "falls": 13,
+          "mean_rough_return": -0.6723749776646583,
+          "mean_max_lateral_error_m": 0.3164159881898783,
+          "mean_defined_speed_mae_mps": 0.07590054089520494,
+          "failed_checks": {
+            "within_lane": 6,
+            "stop": 15,
+            "upright": 13,
+            "on_test_surface": 4,
+            "progress": 13,
+            "turn": 13,
+            "speed": 3
+          }
+        },
+        "by_case": {
+          "cross_slope": {
+            "n": 16,
+            "passed": 10,
+            "falls": 0,
+            "mean_rough_return": 1.5087403029417994,
+            "mean_max_lateral_error_m": 0.5930179176555813,
+            "mean_defined_speed_mae_mps": 0.055205038729645654,
+            "failed_checks": {
+              "within_lane": 6,
+              "stop": 2
+            }
+          },
+          "gravel": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "mean_rough_return": 3.4404750046984507,
+            "mean_max_lateral_error_m": 0.14920749364514901,
+            "mean_defined_speed_mae_mps": 0.0636253411244689,
+            "failed_checks": {}
+          },
+          "stairs": {
+            "n": 16,
+            "passed": 2,
+            "falls": 13,
+            "mean_rough_return": -6.966340240634225,
+            "mean_max_lateral_error_m": 0.20702255326890465,
+            "mean_defined_speed_mae_mps": 0.10887124283150026,
+            "failed_checks": {
+              "upright": 13,
+              "on_test_surface": 4,
+              "progress": 13,
+              "turn": 13,
+              "stop": 13,
+              "speed": 3
+            }
+          }
+        }
+      }
+    },
+    "round3": {
+      "rough": {
+        "total": {
+          "n": 48,
+          "passed": 32,
+          "falls": 10,
+          "mean_rough_return": 0.04649224818774075,
+          "mean_max_lateral_error_m": 0.31720144890188273,
+          "mean_defined_speed_mae_mps": 0.08012443654362297,
+          "failed_checks": {
+            "within_lane": 6,
+            "progress": 10,
+            "stop": 12,
+            "upright": 10,
+            "on_test_surface": 6,
+            "turn": 10,
+            "speed": 1
+          }
+        },
+        "by_case": {
+          "cross_slope": {
+            "n": 16,
+            "passed": 10,
+            "falls": 0,
+            "mean_rough_return": 1.432090488696899,
+            "mean_max_lateral_error_m": 0.6060186142207332,
+            "mean_defined_speed_mae_mps": 0.060517802461828835,
+            "failed_checks": {
+              "within_lane": 6,
+              "progress": 1,
+              "stop": 2
+            }
+          },
+          "gravel": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "mean_rough_return": 3.30033560266131,
+            "mean_max_lateral_error_m": 0.15782629548466368,
+            "mean_defined_speed_mae_mps": 0.07603169905180071,
+            "failed_checks": {}
+          },
+          "stairs": {
+            "n": 16,
+            "passed": 6,
+            "falls": 10,
+            "mean_rough_return": -4.5929493467949865,
+            "mean_max_lateral_error_m": 0.18775943700025133,
+            "mean_defined_speed_mae_mps": 0.10382380811723937,
+            "failed_checks": {
+              "upright": 10,
+              "on_test_surface": 6,
+              "progress": 9,
+              "turn": 10,
+              "stop": 10,
+              "speed": 1
+            }
+          }
+        }
+      }
+    },
+    "round4": {
+      "rough": {
+        "total": {
+          "n": 48,
+          "passed": 34,
+          "falls": 7,
+          "mean_rough_return": 0.8442316690885218,
+          "mean_max_lateral_error_m": 0.25814165009320506,
+          "mean_defined_speed_mae_mps": 0.08080479268695148,
+          "failed_checks": {
+            "within_lane": 4,
+            "stop": 12,
+            "progress": 9,
+            "speed": 3,
+            "upright": 7,
+            "turn": 7,
+            "on_test_surface": 2
+          }
+        },
+        "by_case": {
+          "cross_slope": {
+            "n": 16,
+            "passed": 10,
+            "falls": 0,
+            "mean_rough_return": 1.6675143884500456,
+            "mean_max_lateral_error_m": 0.39365733843780204,
+            "mean_defined_speed_mae_mps": 0.05535238121903396,
+            "failed_checks": {
+              "within_lane": 4,
+              "stop": 5,
+              "progress": 2
+            }
+          },
+          "gravel": {
+            "n": 16,
+            "passed": 16,
+            "falls": 0,
+            "mean_rough_return": 3.3827356298420233,
+            "mean_max_lateral_error_m": 0.1559797389748921,
+            "mean_defined_speed_mae_mps": 0.06962536902391353,
+            "failed_checks": {}
+          },
+          "stairs": {
+            "n": 16,
+            "passed": 8,
+            "falls": 7,
+            "mean_rough_return": -2.5175550110265035,
+            "mean_max_lateral_error_m": 0.22478787286692098,
+            "mean_defined_speed_mae_mps": 0.11743662781790695,
+            "failed_checks": {
+              "progress": 7,
+              "speed": 3,
+              "upright": 7,
+              "turn": 7,
+              "stop": 7,
+              "on_test_surface": 2
+            }
+          }
+        }
+      }
+    },
+    "rpl": {
+      "rough": {
+        "total": {
+          "n": 48,
+          "passed": 30,
+          "falls": 2,
+          "mean_rough_return": 1.1972361733555483,
+          "mean_max_lateral_error_m": 0.6151823991582913,
+          "mean_defined_speed_mae_mps": 0.0913388385674082,
+          "failed_checks": {
+            "progress": 3,
+            "within_lane": 15,
+            "stop": 3,
+            "speed": 3,
+            "upright": 2,
+            "on_test_surface": 1,
+            "turn": 2
+          }
+        },
+        "by_case": {
+          "cross_slope": {
+            "n": 16,
+            "passed": 2,
+            "falls": 0,
+            "mean_rough_return": -0.457960253370153,
+            "mean_max_lateral_error_m": 1.228381257194042,
+            "mean_defined_speed_mae_mps": 0.06463689905974193,
+            "failed_checks": {
+              "within_lane": 14,
+              "stop": 1
+            }
+          },
+          "gravel": {
+            "n": 16,
+            "passed": 15,
+            "falls": 0,
+            "mean_rough_return": 2.795774977610866,
+            "mean_max_lateral_error_m": 0.3135730626702663,
+            "mean_defined_speed_mae_mps": 0.09652949863926624,
+            "failed_checks": {
+              "progress": 1
+            }
+          },
+          "stairs": {
+            "n": 16,
+            "passed": 13,
+            "falls": 2,
+            "mean_rough_return": 1.2538937958259324,
+            "mean_max_lateral_error_m": 0.30359287761056575,
+            "mean_defined_speed_mae_mps": 0.1128501180032164,
+            "failed_checks": {
+              "within_lane": 1,
+              "speed": 3,
+              "upright": 2,
+              "on_test_surface": 1,
+              "progress": 2,
+              "turn": 2,
+              "stop": 2
+            }
+          }
+        }
+      }
+    }
+  },
+  "extended_paired_rough": {
+    "both_passed": 30,
+    "both_failed": 12,
+    "round4_only": 4,
+    "round3_only": 2,
+    "mean_reward_change": 0.797739420900781
+  },
+  "regression": {
+    "first32": {
+      "n": 32,
+      "passed": 32,
+      "falls": 0,
+      "unsafe": 0
+    },
+    "confirmation": {
+      "navigation": {
+        "n": 64,
+        "passed": 64,
+        "falls": 0,
+        "unsafe": 0
+      }
+    },
+    "holdout": {
+      "navigation": {
+        "n": 48,
+        "passed": 48,
+        "falls": 0,
+        "unsafe": 0
+      }
+    },
+    "r3_final": {
+      "navigation": {
+        "n": 96,
+        "passed": 96,
+        "falls": 0,
+        "unsafe": 0
+      },
+      "rough": {
+        "n": 54,
+        "passed": 52,
+        "falls": 0,
+        "mean_rough_return": 3.2103597456930957,
+        "mean_max_lateral_error_m": 0.201558778945296,
+        "mean_defined_speed_mae_mps": 0.058431347762693736,
+        "failed_checks": {
+          "stop": 1,
+          "speed": 1
+        }
+      },
+      "transfer": {
+        "n": 60,
+        "passed": 60,
+        "falls": 0,
+        "unsafe": 0
+      }
+    }
+  }
+}

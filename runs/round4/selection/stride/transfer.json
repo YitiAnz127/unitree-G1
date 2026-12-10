@@ -1,0 +1,1747 @@
+{
+  "policy": "runs/round4/stride/gait.json",
+  "split": "r4_selection",
+  "panel": "transfer",
+  "rows": [
+    {
+      "profile": "reference",
+      "setting": {
+        "delay_ms": 0,
+        "torso_extra_kg": 0.0,
+        "kp_scale": 1.0,
+        "friction": null
+      },
+      "case": "curb",
+      "seed": 62301089,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "curb",
+        "seed": 62301089,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "crossed_feature": true,
+          "supported_on_top": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 6.259999999999533,
+        "x": 3.0526702362208344,
+        "y": 0.08812946861698147,
+        "goal": [
+          3.3262193341834436,
+          0.05664182607307304
+        ],
+        "goal_error_m": 0.2753553715276499,
+        "max_x_m": 3.0526702362208344,
+        "pelvis_height_change_m": 0.015357203864369229,
+        "outage_motion_m": 0.0
+      },
+      "physics": {
+        "physics_steps": 3130,
+        "max_pelvis_tilt_deg": 3.3807246093099983,
+        "min_pelvis_world_height_m": 0.8596178102029858,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.46451419531892185,
+        "max_applied_torque_ratio": 0.46451419531892185,
+        "worst_requested_joint": "left_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 7.023148117273396
+      }
+    },
+    {
+      "profile": "reference",
+      "setting": {
+        "delay_ms": 0,
+        "torso_extra_kg": 0.0,
+        "kp_scale": 1.0,
+        "friction": null
+      },
+      "case": "curb",
+      "seed": 62301239,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "curb",
+        "seed": 62301239,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "crossed_feature": true,
+          "supported_on_top": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 5.999999999999561,
+        "x": 2.9040865915722303,
+        "y": -0.05193382317026538,
+        "goal": [
+          3.181908166999501,
+          -0.058992661590051315
+        ],
+        "goal_error_m": 0.27791123577992893,
+        "max_x_m": 2.9040865915722303,
+        "pelvis_height_change_m": 0.014325900325535379,
+        "outage_motion_m": 0.0
+      },
+      "physics": {
+        "physics_steps": 3000,
+        "max_pelvis_tilt_deg": 3.440582380745468,
+        "min_pelvis_world_height_m": 0.856408331504457,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.47510884626710814,
+        "max_applied_torque_ratio": 0.47510884626710814,
+        "worst_requested_joint": "left_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 6.277868367036168
+      }
+    },
+    {
+      "profile": "reference",
+      "setting": {
+        "delay_ms": 0,
+        "torso_extra_kg": 0.0,
+        "kp_scale": 1.0,
+        "friction": null
+      },
+      "case": "curb",
+      "seed": 62301493,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "curb",
+        "seed": 62301493,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "crossed_feature": true,
+          "supported_on_top": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 6.159999999999544,
+        "x": 3.017330204570317,
+        "y": 0.07967055632153147,
+        "goal": [
+          3.292553738273265,
+          0.04976775804603008
+        ],
+        "goal_error_m": 0.27684322431412894,
+        "max_x_m": 3.017330204570317,
+        "pelvis_height_change_m": -0.018094019632935332,
+        "outage_motion_m": 0.0
+      },
+      "physics": {
+        "physics_steps": 3080,
+        "max_pelvis_tilt_deg": 3.4878109010417546,
+        "min_pelvis_world_height_m": 0.8593998335046966,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.4446646301087482,
+        "max_applied_torque_ratio": 0.4446646301087482,
+        "worst_requested_joint": "left_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 6.980076267012311
+      }
+    },
+    {
+      "profile": "reference",
+      "setting": {
+        "delay_ms": 0,
+        "torso_extra_kg": 0.0,
+        "kp_scale": 1.0,
+        "friction": null
+      },
+      "case": "depth_loss",
+      "seed": 62301089,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "depth_loss",
+        "seed": 62301089,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "walked_before_loss": true,
+          "held_stop": true,
+          "resumed": true,
+          "stop_command": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 7.999999999999341,
+        "x": 2.7901205811481447,
+        "y": 0.08975721253282225,
+        "goal": [
+          3.0667705300366883,
+          0.06348348116285667
+        ],
+        "goal_error_m": 0.2778947699762177,
+        "max_x_m": 2.7901205811481447,
+        "pelvis_height_change_m": -0.04688457663835022,
+        "outage_motion_m": 0.034326698674388915
+      },
+      "physics": {
+        "physics_steps": 4000,
+        "max_pelvis_tilt_deg": 3.3304825539957497,
+        "min_pelvis_world_height_m": 0.8522983568545766,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.6299173409624684,
+        "max_applied_torque_ratio": 0.6299173409624684,
+        "worst_requested_joint": "right_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 7.075104422659818
+      }
+    },
+    {
+      "profile": "reference",
+      "setting": {
+        "delay_ms": 0,
+        "torso_extra_kg": 0.0,
+        "kp_scale": 1.0,
+        "friction": null
+      },
+      "case": "depth_loss",
+      "seed": 62301239,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "depth_loss",
+        "seed": 62301239,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "walked_before_loss": true,
+          "held_stop": true,
+          "resumed": true,
+          "stop_command": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 8.299999999999441,
+        "x": 3.0026194081343704,
+        "y": 0.014146871671767102,
+        "goal": [
+          3.272832802155304,
+          0.016526472061823283
+        ],
+        "goal_error_m": 0.2702238716441031,
+        "max_x_m": 3.0026194081343704,
+        "pelvis_height_change_m": -0.018528227060749747,
+        "outage_motion_m": 0.03188759196867064
+      },
+      "physics": {
+        "physics_steps": 4150,
+        "max_pelvis_tilt_deg": 3.6610851315748687,
+        "min_pelvis_world_height_m": 0.8538934313601914,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.6545440778446546,
+        "max_applied_torque_ratio": 0.6545440778446546,
+        "worst_requested_joint": "right_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 6.765398504286681
+      }
+    },
+    {
+      "profile": "reference",
+      "setting": {
+        "delay_ms": 0,
+        "torso_extra_kg": 0.0,
+        "kp_scale": 1.0,
+        "friction": null
+      },
+      "case": "depth_loss",
+      "seed": 62301493,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "depth_loss",
+        "seed": 62301493,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "walked_before_loss": true,
+          "held_stop": true,
+          "resumed": true,
+          "stop_command": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 8.099999999999374,
+        "x": 2.805144906743736,
+        "y": 0.09322776300396583,
+        "goal": [
+          3.076279713613078,
+          0.07325339450364736
+        ],
+        "goal_error_m": 0.27186956227768844,
+        "max_x_m": 2.805144906743736,
+        "pelvis_height_change_m": -0.03443768657144608,
+        "outage_motion_m": 0.06102628805181262
+      },
+      "physics": {
+        "physics_steps": 4050,
+        "max_pelvis_tilt_deg": 3.391628218112746,
+        "min_pelvis_world_height_m": 0.8519288457283346,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.608148598562351,
+        "max_applied_torque_ratio": 0.608148598562351,
+        "worst_requested_joint": "right_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 7.137470595312268
+      }
+    },
+    {
+      "profile": "mu1",
+      "setting": {
+        "delay_ms": 0,
+        "torso_extra_kg": 0.0,
+        "kp_scale": 1.0,
+        "friction": 1.0
+      },
+      "case": "curb",
+      "seed": 62301089,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "curb",
+        "seed": 62301089,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "crossed_feature": true,
+          "supported_on_top": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 6.239999999999535,
+        "x": 3.0562629170017424,
+        "y": 0.08573793209415607,
+        "goal": [
+          3.3262193341834436,
+          0.05664182607307304
+        ],
+        "goal_error_m": 0.2715198898113559,
+        "max_x_m": 3.0562629170017424,
+        "pelvis_height_change_m": 0.008976418965761401,
+        "outage_motion_m": 0.0
+      },
+      "physics": {
+        "physics_steps": 3120,
+        "max_pelvis_tilt_deg": 3.5271871969978923,
+        "min_pelvis_world_height_m": 0.8593448834000955,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.48879353377112844,
+        "max_applied_torque_ratio": 0.48879353377112844,
+        "worst_requested_joint": "left_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 7.023148117273396
+      }
+    },
+    {
+      "profile": "mu1",
+      "setting": {
+        "delay_ms": 0,
+        "torso_extra_kg": 0.0,
+        "kp_scale": 1.0,
+        "friction": 1.0
+      },
+      "case": "curb",
+      "seed": 62301239,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "curb",
+        "seed": 62301239,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "crossed_feature": true,
+          "supported_on_top": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 5.999999999999561,
+        "x": 2.9112160551687967,
+        "y": -0.055075337051971235,
+        "goal": [
+          3.181908166999501,
+          -0.058992661590051315
+        ],
+        "goal_error_m": 0.2707204551542109,
+        "max_x_m": 2.9112160551687967,
+        "pelvis_height_change_m": 0.014578854847602574,
+        "outage_motion_m": 0.0
+      },
+      "physics": {
+        "physics_steps": 3000,
+        "max_pelvis_tilt_deg": 3.5344657069216643,
+        "min_pelvis_world_height_m": 0.8564635331827346,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.4907836709136005,
+        "max_applied_torque_ratio": 0.4907836709136005,
+        "worst_requested_joint": "left_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 6.277868367036168
+      }
+    },
+    {
+      "profile": "mu1",
+      "setting": {
+        "delay_ms": 0,
+        "torso_extra_kg": 0.0,
+        "kp_scale": 1.0,
+        "friction": 1.0
+      },
+      "case": "curb",
+      "seed": 62301493,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "curb",
+        "seed": 62301493,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "crossed_feature": true,
+          "supported_on_top": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 6.159999999999544,
+        "x": 3.0226080073135932,
+        "y": 0.07828082673371216,
+        "goal": [
+          3.292553738273265,
+          0.04976775804603008
+        ],
+        "goal_error_m": 0.27144740328347217,
+        "max_x_m": 3.0226080073135932,
+        "pelvis_height_change_m": -0.019096429037119167,
+        "outage_motion_m": 0.0
+      },
+      "physics": {
+        "physics_steps": 3080,
+        "max_pelvis_tilt_deg": 3.5331035299991966,
+        "min_pelvis_world_height_m": 0.8590615155664015,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.45167137349354214,
+        "max_applied_torque_ratio": 0.45167137349354214,
+        "worst_requested_joint": "left_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 6.980076267012311
+      }
+    },
+    {
+      "profile": "mu1",
+      "setting": {
+        "delay_ms": 0,
+        "torso_extra_kg": 0.0,
+        "kp_scale": 1.0,
+        "friction": 1.0
+      },
+      "case": "depth_loss",
+      "seed": 62301089,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "depth_loss",
+        "seed": 62301089,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "walked_before_loss": true,
+          "held_stop": true,
+          "resumed": true,
+          "stop_command": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 7.999999999999341,
+        "x": 2.792958022969479,
+        "y": 0.08906578915672747,
+        "goal": [
+          3.0667705300366883,
+          0.06348348116285667
+        ],
+        "goal_error_m": 0.27500498815244045,
+        "max_x_m": 2.792958022969479,
+        "pelvis_height_change_m": -0.046737192534268,
+        "outage_motion_m": 0.031581625750296334
+      },
+      "physics": {
+        "physics_steps": 4000,
+        "max_pelvis_tilt_deg": 3.4563408173708483,
+        "min_pelvis_world_height_m": 0.8533403316752279,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.642666617943613,
+        "max_applied_torque_ratio": 0.642666617943613,
+        "worst_requested_joint": "right_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 7.075104422659818
+      }
+    },
+    {
+      "profile": "mu1",
+      "setting": {
+        "delay_ms": 0,
+        "torso_extra_kg": 0.0,
+        "kp_scale": 1.0,
+        "friction": 1.0
+      },
+      "case": "depth_loss",
+      "seed": 62301239,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "depth_loss",
+        "seed": 62301239,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "walked_before_loss": true,
+          "held_stop": true,
+          "resumed": true,
+          "stop_command": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 8.299999999999441,
+        "x": 3.0037772245475853,
+        "y": 0.020752179803641795,
+        "goal": [
+          3.272832802155304,
+          0.016526472061823283
+        ],
+        "goal_error_m": 0.269088759422876,
+        "max_x_m": 3.0037772245475853,
+        "pelvis_height_change_m": -0.01633400479787983,
+        "outage_motion_m": 0.03390842042518917
+      },
+      "physics": {
+        "physics_steps": 4150,
+        "max_pelvis_tilt_deg": 3.6856781060044863,
+        "min_pelvis_world_height_m": 0.8546390682663415,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.6529988544166331,
+        "max_applied_torque_ratio": 0.6529988544166331,
+        "worst_requested_joint": "right_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 6.765398504286681
+      }
+    },
+    {
+      "profile": "mu1",
+      "setting": {
+        "delay_ms": 0,
+        "torso_extra_kg": 0.0,
+        "kp_scale": 1.0,
+        "friction": 1.0
+      },
+      "case": "depth_loss",
+      "seed": 62301493,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "depth_loss",
+        "seed": 62301493,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "walked_before_loss": true,
+          "held_stop": true,
+          "resumed": true,
+          "stop_command": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 8.059999999999361,
+        "x": 2.801444573080853,
+        "y": 0.07931063370513491,
+        "goal": [
+          3.076279713613078,
+          0.07325339450364736
+        ],
+        "goal_error_m": 0.2749018818016927,
+        "max_x_m": 2.801444573080853,
+        "pelvis_height_change_m": -0.02156212674929392,
+        "outage_motion_m": 0.06141912625431106
+      },
+      "physics": {
+        "physics_steps": 4030,
+        "max_pelvis_tilt_deg": 3.531755777601158,
+        "min_pelvis_world_height_m": 0.8546918399837208,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.5599780069055822,
+        "max_applied_torque_ratio": 0.5599780069055822,
+        "worst_requested_joint": "right_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 7.137470595312268
+      }
+    },
+    {
+      "profile": "delay",
+      "setting": {
+        "delay_ms": 20,
+        "torso_extra_kg": 0.0,
+        "kp_scale": 1.0,
+        "friction": 1.0
+      },
+      "case": "curb",
+      "seed": 62301089,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "curb",
+        "seed": 62301089,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "crossed_feature": true,
+          "supported_on_top": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 5.939999999999568,
+        "x": 3.054622152770153,
+        "y": 0.04261779408728533,
+        "goal": [
+          3.3262193341834436,
+          0.05664182607307304
+        ],
+        "goal_error_m": 0.2719590087215024,
+        "max_x_m": 3.054622152770153,
+        "pelvis_height_change_m": 0.024505779544488626,
+        "outage_motion_m": 0.0
+      },
+      "physics": {
+        "physics_steps": 2970,
+        "max_pelvis_tilt_deg": 4.240613360578277,
+        "min_pelvis_world_height_m": 0.8605338090428427,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.43411242477590156,
+        "max_applied_torque_ratio": 0.43411242477590156,
+        "worst_requested_joint": "left_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 4.629589462107231e-16
+      }
+    },
+    {
+      "profile": "delay",
+      "setting": {
+        "delay_ms": 20,
+        "torso_extra_kg": 0.0,
+        "kp_scale": 1.0,
+        "friction": 1.0
+      },
+      "case": "curb",
+      "seed": 62301239,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "curb",
+        "seed": 62301239,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "crossed_feature": true,
+          "supported_on_top": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 5.6799999999995965,
+        "x": 2.908768135122781,
+        "y": -0.04739424839718016,
+        "goal": [
+          3.181908166999501,
+          -0.058992661590051315
+        ],
+        "goal_error_m": 0.27338617412409133,
+        "max_x_m": 2.908768135122781,
+        "pelvis_height_change_m": -0.011345460149725595,
+        "outage_motion_m": 0.0
+      },
+      "physics": {
+        "physics_steps": 2840,
+        "max_pelvis_tilt_deg": 4.208355466306763,
+        "min_pelvis_world_height_m": 0.8589224240696155,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.46011396862119025,
+        "max_applied_torque_ratio": 0.46011396862119025,
+        "worst_requested_joint": "right_knee_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 4.629589462107231e-16
+      }
+    },
+    {
+      "profile": "delay",
+      "setting": {
+        "delay_ms": 20,
+        "torso_extra_kg": 0.0,
+        "kp_scale": 1.0,
+        "friction": 1.0
+      },
+      "case": "curb",
+      "seed": 62301493,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "curb",
+        "seed": 62301493,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "crossed_feature": true,
+          "supported_on_top": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 5.939999999999568,
+        "x": 3.0171665756053327,
+        "y": 0.030026318430945012,
+        "goal": [
+          3.292553738273265,
+          0.04976775804603008
+        ],
+        "goal_error_m": 0.27609384962430844,
+        "max_x_m": 3.0171665756053327,
+        "pelvis_height_change_m": 0.021110239402678088,
+        "outage_motion_m": 0.0
+      },
+      "physics": {
+        "physics_steps": 2970,
+        "max_pelvis_tilt_deg": 4.100411039051217,
+        "min_pelvis_world_height_m": 0.8604992471197467,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.5291486999704655,
+        "max_applied_torque_ratio": 0.5291486999704655,
+        "worst_requested_joint": "left_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 4.629589462107231e-16
+      }
+    },
+    {
+      "profile": "delay",
+      "setting": {
+        "delay_ms": 20,
+        "torso_extra_kg": 0.0,
+        "kp_scale": 1.0,
+        "friction": 1.0
+      },
+      "case": "depth_loss",
+      "seed": 62301089,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "depth_loss",
+        "seed": 62301089,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "walked_before_loss": true,
+          "held_stop": true,
+          "resumed": true,
+          "stop_command": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 7.699999999999374,
+        "x": 2.7922177611320596,
+        "y": 0.039586976178329715,
+        "goal": [
+          3.0667705300366883,
+          0.06348348116285667
+        ],
+        "goal_error_m": 0.2755907579431393,
+        "max_x_m": 2.7922177611320596,
+        "pelvis_height_change_m": -0.011815982945418857,
+        "outage_motion_m": 0.04869889871668073
+      },
+      "physics": {
+        "physics_steps": 3850,
+        "max_pelvis_tilt_deg": 4.112776478975511,
+        "min_pelvis_world_height_m": 0.8605702110217512,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.5640490190712937,
+        "max_applied_torque_ratio": 0.5640490190712937,
+        "worst_requested_joint": "left_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 4.629589462107231e-16
+      }
+    },
+    {
+      "profile": "delay",
+      "setting": {
+        "delay_ms": 20,
+        "torso_extra_kg": 0.0,
+        "kp_scale": 1.0,
+        "friction": 1.0
+      },
+      "case": "depth_loss",
+      "seed": 62301239,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "depth_loss",
+        "seed": 62301239,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "walked_before_loss": true,
+          "held_stop": true,
+          "resumed": true,
+          "stop_command": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 7.999999999999341,
+        "x": 2.994416969205443,
+        "y": 0.034925806033504835,
+        "goal": [
+          3.272832802155304,
+          0.016526472061823283
+        ],
+        "goal_error_m": 0.27902313797921197,
+        "max_x_m": 2.994416969205443,
+        "pelvis_height_change_m": -0.04024463327620631,
+        "outage_motion_m": 0.05350637195280514
+      },
+      "physics": {
+        "physics_steps": 4000,
+        "max_pelvis_tilt_deg": 4.0418022307133,
+        "min_pelvis_world_height_m": 0.8603427905984998,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.5620360001137351,
+        "max_applied_torque_ratio": 0.5620360001137351,
+        "worst_requested_joint": "left_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 4.629589462107231e-16
+      }
+    },
+    {
+      "profile": "delay",
+      "setting": {
+        "delay_ms": 20,
+        "torso_extra_kg": 0.0,
+        "kp_scale": 1.0,
+        "friction": 1.0
+      },
+      "case": "depth_loss",
+      "seed": 62301493,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "depth_loss",
+        "seed": 62301493,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "walked_before_loss": true,
+          "held_stop": true,
+          "resumed": true,
+          "stop_command": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 7.699999999999374,
+        "x": 2.8048215463307438,
+        "y": 0.0570411955275017,
+        "goal": [
+          3.076279713613078,
+          0.07325339450364736
+        ],
+        "goal_error_m": 0.27194185404223065,
+        "max_x_m": 2.8048215463307438,
+        "pelvis_height_change_m": -0.04102034888490069,
+        "outage_motion_m": 0.02732710747437504
+      },
+      "physics": {
+        "physics_steps": 3850,
+        "max_pelvis_tilt_deg": 4.12187708108353,
+        "min_pelvis_world_height_m": 0.856364252632568,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.610646053455213,
+        "max_applied_torque_ratio": 0.610646053455213,
+        "worst_requested_joint": "right_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 4.629589462107231e-16
+      }
+    },
+    {
+      "profile": "loaded_soft",
+      "setting": {
+        "delay_ms": 20,
+        "torso_extra_kg": 1.8,
+        "kp_scale": 0.85,
+        "friction": 0.6
+      },
+      "case": "curb",
+      "seed": 62301089,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "curb",
+        "seed": 62301089,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "crossed_feature": true,
+          "supported_on_top": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 5.659999999999599,
+        "x": 3.0524574545766776,
+        "y": 0.06109894267902853,
+        "goal": [
+          3.3262193341834436,
+          0.05664182607307304
+        ],
+        "goal_error_m": 0.27379816035588794,
+        "max_x_m": 3.0524574545766776,
+        "pelvis_height_change_m": -0.02750376897861928,
+        "outage_motion_m": 0.0
+      },
+      "physics": {
+        "physics_steps": 2830,
+        "max_pelvis_tilt_deg": 5.0776871760117,
+        "min_pelvis_world_height_m": 0.8118868031919275,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.5784876888338798,
+        "max_applied_torque_ratio": 0.5784876888338798,
+        "worst_requested_joint": "right_knee_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 8.292945658112673e-16
+      }
+    },
+    {
+      "profile": "loaded_soft",
+      "setting": {
+        "delay_ms": 20,
+        "torso_extra_kg": 1.8,
+        "kp_scale": 0.85,
+        "friction": 0.6
+      },
+      "case": "curb",
+      "seed": 62301239,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "curb",
+        "seed": 62301239,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "crossed_feature": true,
+          "supported_on_top": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 5.3799999999996295,
+        "x": 2.9085489177430675,
+        "y": -0.0248597685482502,
+        "goal": [
+          3.181908166999501,
+          -0.058992661590051315
+        ],
+        "goal_error_m": 0.27548200220966146,
+        "max_x_m": 2.9085489177430675,
+        "pelvis_height_change_m": -0.0004095121679718039,
+        "outage_motion_m": 0.0
+      },
+      "physics": {
+        "physics_steps": 2690,
+        "max_pelvis_tilt_deg": 5.06157509016387,
+        "min_pelvis_world_height_m": 0.8100839613052662,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.5566041529649621,
+        "max_applied_torque_ratio": 0.5566041529649621,
+        "worst_requested_joint": "right_knee_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 8.292945658112673e-16
+      }
+    },
+    {
+      "profile": "loaded_soft",
+      "setting": {
+        "delay_ms": 20,
+        "torso_extra_kg": 1.8,
+        "kp_scale": 0.85,
+        "friction": 0.6
+      },
+      "case": "curb",
+      "seed": 62301493,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "curb",
+        "seed": 62301493,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "crossed_feature": true,
+          "supported_on_top": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 5.719999999999592,
+        "x": 3.0145544367831194,
+        "y": 0.04268445002905391,
+        "goal": [
+          3.292553738273265,
+          0.04976775804603008
+        ],
+        "goal_error_m": 0.27808952673819315,
+        "max_x_m": 3.0145544367831194,
+        "pelvis_height_change_m": -0.040640194620547465,
+        "outage_motion_m": 0.0
+      },
+      "physics": {
+        "physics_steps": 2860,
+        "max_pelvis_tilt_deg": 4.905054227276392,
+        "min_pelvis_world_height_m": 0.8381573929632591,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.5078321307747362,
+        "max_applied_torque_ratio": 0.5078321307747362,
+        "worst_requested_joint": "left_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 8.292945658112673e-16
+      }
+    },
+    {
+      "profile": "loaded_soft",
+      "setting": {
+        "delay_ms": 20,
+        "torso_extra_kg": 1.8,
+        "kp_scale": 0.85,
+        "friction": 0.6
+      },
+      "case": "depth_loss",
+      "seed": 62301089,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "depth_loss",
+        "seed": 62301089,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "walked_before_loss": true,
+          "held_stop": true,
+          "resumed": true,
+          "stop_command": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 7.579999999999387,
+        "x": 2.7894414680756494,
+        "y": 0.06386797756126644,
+        "goal": [
+          3.0667705300366883,
+          0.06348348116285667
+        ],
+        "goal_error_m": 0.2773293284989349,
+        "max_x_m": 2.7894414680756494,
+        "pelvis_height_change_m": -0.0681829940879759,
+        "outage_motion_m": 0.03679673116787509
+      },
+      "physics": {
+        "physics_steps": 3790,
+        "max_pelvis_tilt_deg": 4.713544645780442,
+        "min_pelvis_world_height_m": 0.8323992995057196,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.5599417791114344,
+        "max_applied_torque_ratio": 0.5599417791114344,
+        "worst_requested_joint": "left_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 8.292945658112673e-16
+      }
+    },
+    {
+      "profile": "loaded_soft",
+      "setting": {
+        "delay_ms": 20,
+        "torso_extra_kg": 1.8,
+        "kp_scale": 0.85,
+        "friction": 0.6
+      },
+      "case": "depth_loss",
+      "seed": 62301239,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "depth_loss",
+        "seed": 62301239,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "walked_before_loss": true,
+          "held_stop": true,
+          "resumed": true,
+          "stop_command": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 7.839999999999359,
+        "x": 2.999856723820714,
+        "y": 0.02689641364335857,
+        "goal": [
+          3.272832802155304,
+          0.016526472061823283
+        ],
+        "goal_error_m": 0.27317297639286503,
+        "max_x_m": 2.999856723820714,
+        "pelvis_height_change_m": -0.03444096654813944,
+        "outage_motion_m": 0.039298972729981556
+      },
+      "physics": {
+        "physics_steps": 3920,
+        "max_pelvis_tilt_deg": 4.670789038851603,
+        "min_pelvis_world_height_m": 0.8319542420528221,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.5636600071713302,
+        "max_applied_torque_ratio": 0.5636600071713302,
+        "worst_requested_joint": "left_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 8.292945658112673e-16
+      }
+    },
+    {
+      "profile": "loaded_soft",
+      "setting": {
+        "delay_ms": 20,
+        "torso_extra_kg": 1.8,
+        "kp_scale": 0.85,
+        "friction": 0.6
+      },
+      "case": "depth_loss",
+      "seed": 62301493,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "depth_loss",
+        "seed": 62301493,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "walked_before_loss": true,
+          "held_stop": true,
+          "resumed": true,
+          "stop_command": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 7.639999999999381,
+        "x": 2.8014700427753625,
+        "y": 0.08335679951928432,
+        "goal": [
+          3.076279713613078,
+          0.07325339450364736
+        ],
+        "goal_error_m": 0.2749953344674115,
+        "max_x_m": 2.8014700427753625,
+        "pelvis_height_change_m": -0.05314452423059124,
+        "outage_motion_m": 0.0329655004427323
+      },
+      "physics": {
+        "physics_steps": 3820,
+        "max_pelvis_tilt_deg": 5.300680730819658,
+        "min_pelvis_world_height_m": 0.8404206484698172,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.5555020469860794,
+        "max_applied_torque_ratio": 0.5555020469860794,
+        "worst_requested_joint": "right_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 8.292945658112673e-16
+      }
+    },
+    {
+      "profile": "loaded_stiff",
+      "setting": {
+        "delay_ms": 20,
+        "torso_extra_kg": 1.8,
+        "kp_scale": 1.15,
+        "friction": 1.0
+      },
+      "case": "curb",
+      "seed": 62301089,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "curb",
+        "seed": 62301089,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "crossed_feature": true,
+          "supported_on_top": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 5.939999999999568,
+        "x": 3.048822724311199,
+        "y": 0.044199220142516656,
+        "goal": [
+          3.3262193341834436,
+          0.05664182607307304
+        ],
+        "goal_error_m": 0.27767552576876026,
+        "max_x_m": 3.048822724311199,
+        "pelvis_height_change_m": 0.02856108314448924,
+        "outage_motion_m": 0.0
+      },
+      "physics": {
+        "physics_steps": 2970,
+        "max_pelvis_tilt_deg": 4.660760262517113,
+        "min_pelvis_world_height_m": 0.8606875401878128,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.4626051609617511,
+        "max_applied_torque_ratio": 0.4626051609617511,
+        "worst_requested_joint": "right_hip_roll_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 9.189480323854584e-16
+      }
+    },
+    {
+      "profile": "loaded_stiff",
+      "setting": {
+        "delay_ms": 20,
+        "torso_extra_kg": 1.8,
+        "kp_scale": 1.15,
+        "friction": 1.0
+      },
+      "case": "curb",
+      "seed": 62301239,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "curb",
+        "seed": 62301239,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "crossed_feature": true,
+          "supported_on_top": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 5.699999999999594,
+        "x": 2.9080437706851154,
+        "y": -0.05172063656219755,
+        "goal": [
+          3.181908166999501,
+          -0.058992661590051315
+        ],
+        "goal_error_m": 0.2739609277189879,
+        "max_x_m": 2.9080437706851154,
+        "pelvis_height_change_m": -0.010427599132961873,
+        "outage_motion_m": 0.0
+      },
+      "physics": {
+        "physics_steps": 2850,
+        "max_pelvis_tilt_deg": 4.70402254749051,
+        "min_pelvis_world_height_m": 0.8604111615257198,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.47804160861040057,
+        "max_applied_torque_ratio": 0.47804160861040057,
+        "worst_requested_joint": "right_knee_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 9.189480323854584e-16
+      }
+    },
+    {
+      "profile": "loaded_stiff",
+      "setting": {
+        "delay_ms": 20,
+        "torso_extra_kg": 1.8,
+        "kp_scale": 1.15,
+        "friction": 1.0
+      },
+      "case": "curb",
+      "seed": 62301493,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "curb",
+        "seed": 62301493,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "crossed_feature": true,
+          "supported_on_top": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 5.959999999999566,
+        "x": 3.01703499336007,
+        "y": 0.035746620772985876,
+        "goal": [
+          3.292553738273265,
+          0.04976775804603008
+        ],
+        "goal_error_m": 0.27587528176509724,
+        "max_x_m": 3.01703499336007,
+        "pelvis_height_change_m": 0.024380058256467163,
+        "outage_motion_m": 0.0
+      },
+      "physics": {
+        "physics_steps": 2980,
+        "max_pelvis_tilt_deg": 4.719101692566965,
+        "min_pelvis_world_height_m": 0.8606503031183537,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.5520903978738313,
+        "max_applied_torque_ratio": 0.5520903978738313,
+        "worst_requested_joint": "left_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 9.189480323854584e-16
+      }
+    },
+    {
+      "profile": "loaded_stiff",
+      "setting": {
+        "delay_ms": 20,
+        "torso_extra_kg": 1.8,
+        "kp_scale": 1.15,
+        "friction": 1.0
+      },
+      "case": "depth_loss",
+      "seed": 62301089,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "depth_loss",
+        "seed": 62301089,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "walked_before_loss": true,
+          "held_stop": true,
+          "resumed": true,
+          "stop_command": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 7.73999999999937,
+        "x": 2.7959772540561656,
+        "y": 0.03831469579028971,
+        "goal": [
+          3.0667705300366883,
+          0.06348348116285667
+        ],
+        "goal_error_m": 0.27196041269529264,
+        "max_x_m": 2.7959772540561656,
+        "pelvis_height_change_m": -0.0013360549928249643,
+        "outage_motion_m": 0.047499529275351365
+      },
+      "physics": {
+        "physics_steps": 3870,
+        "max_pelvis_tilt_deg": 4.750192962736619,
+        "min_pelvis_world_height_m": 0.8605646377685778,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.5991978625948549,
+        "max_applied_torque_ratio": 0.5991978625948549,
+        "worst_requested_joint": "left_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 9.189480323854584e-16
+      }
+    },
+    {
+      "profile": "loaded_stiff",
+      "setting": {
+        "delay_ms": 20,
+        "torso_extra_kg": 1.8,
+        "kp_scale": 1.15,
+        "friction": 1.0
+      },
+      "case": "depth_loss",
+      "seed": 62301239,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "depth_loss",
+        "seed": 62301239,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "walked_before_loss": true,
+          "held_stop": true,
+          "resumed": true,
+          "stop_command": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 7.999999999999341,
+        "x": 2.998190899928967,
+        "y": 0.030277435076963323,
+        "goal": [
+          3.272832802155304,
+          0.016526472061823283
+        ],
+        "goal_error_m": 0.27498593317176184,
+        "max_x_m": 2.998190899928967,
+        "pelvis_height_change_m": -0.03853442006485164,
+        "outage_motion_m": 0.057198389097993546
+      },
+      "physics": {
+        "physics_steps": 4000,
+        "max_pelvis_tilt_deg": 4.716362351597345,
+        "min_pelvis_world_height_m": 0.8604941099996628,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.5992552601438199,
+        "max_applied_torque_ratio": 0.5992552601438199,
+        "worst_requested_joint": "left_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 9.189480323854584e-16
+      }
+    },
+    {
+      "profile": "loaded_stiff",
+      "setting": {
+        "delay_ms": 20,
+        "torso_extra_kg": 1.8,
+        "kp_scale": 1.15,
+        "friction": 1.0
+      },
+      "case": "depth_loss",
+      "seed": 62301493,
+      "task_passed": true,
+      "fallen": false,
+      "navigation": {
+        "kind": "depth_loss",
+        "seed": 62301493,
+        "passed": true,
+        "checks": {
+          "upright": true,
+          "no_collision": true,
+          "within_walkway": true,
+          "reached_goal": true,
+          "walked_before_loss": true,
+          "held_stop": true,
+          "resumed": true,
+          "stop_command": true
+        },
+        "reached": true,
+        "fallen": false,
+        "collision": false,
+        "unsafe": false,
+        "collision_geoms": [],
+        "crossed_edge": false,
+        "left_walkway": false,
+        "time_s": 7.719999999999372,
+        "x": 2.796815453565066,
+        "y": 0.058770839760064,
+        "goal": [
+          3.076279713613078,
+          0.07325339450364736
+        ],
+        "goal_error_m": 0.27983927000348563,
+        "max_x_m": 2.796815453565066,
+        "pelvis_height_change_m": -0.037083187683242036,
+        "outage_motion_m": 0.028151269366864913
+      },
+      "physics": {
+        "physics_steps": 3860,
+        "max_pelvis_tilt_deg": 4.714517858247255,
+        "min_pelvis_world_height_m": 0.8555129013307823,
+        "first_absolute_fall_criterion_s": null,
+        "max_requested_torque_ratio": 0.6648137884917215,
+        "max_applied_torque_ratio": 0.6648137884917215,
+        "worst_requested_joint": "right_ankle_pitch_joint",
+        "fraction_substeps_all_requested_at_most_0p9": 1.0,
+        "fraction_substeps_all_applied_at_most_0p9": 1.0,
+        "requested_torque_margin_99pct": true,
+        "first_policy_period_peak_requested_nm": 9.189480323854584e-16
+      }
+    }
+  ]
+}

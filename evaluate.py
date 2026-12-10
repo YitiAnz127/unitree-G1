@@ -13,7 +13,7 @@ from policy_runtime import simulator_type, navigation_artifacts
 from unitree_baseline.g1_sim import POLICY_PATH
 
 ROOT = Path(__file__).resolve().parent
-DEFAULT_GAIT = ROOT / "runs/round3/release/gait.json"
+DEFAULT_GAIT = ROOT / "runs/round4/release/gait.json"
 DEFAULT_VISION = ROOT / "runs/vision01/perception.onnx"
 DEV_SEEDS = (107, 219, 331)
 TEST_SEEDS = (843019, 843271, 843613, 843929)

@@ -34,6 +34,12 @@ def simulator_type(policy):
     if spec.get("motion_feedback"):
         from adaptive_gait import wrapped_simulator
         base = wrapped_simulator(base, path.parent / spec["motion_feedback"])
+    if spec.get("terrain_preview"):
+        from terrain_preview import wrapped_preview
+        base = wrapped_preview(base, path.parent / spec["terrain_preview"])
+    if spec.get("stride_feedback"):
+        from stride_control import wrapped_stride
+        base = wrapped_stride(base, path.parent / spec["stride_feedback"])
 
     class Controller(base):
         def __init__(self, terrain_xml="", policy_path=None, **kwargs):

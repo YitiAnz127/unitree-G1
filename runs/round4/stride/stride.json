@@ -1,0 +1,13 @@
+{
+  "format": "g1-stride-tracking-v1",
+  "parameters": {
+    "speed_error": 0.2155077004843154,
+    "longitudinal_offset": 0.09128653956986167,
+    "lateral_offset": 0.040971993878864396,
+    "lateral_to_yaw": -0.02872452297267796,
+    "cadence_bias": 0.019031652936704634,
+    "cadence_tracking": 0.12990118732879846
+  },
+  "velocity_window_s": 0.46,
+  "update_hz": 50
+}

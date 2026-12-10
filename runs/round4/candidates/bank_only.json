@@ -1,0 +1,9 @@
+{
+  "format": "g1-feedback-v1",
+  "actor": "../proprio/gait.onnx",
+  "motion_feedback": "../../round3/release/feedback.npz",
+  "braking": "../../round3/release/braking.json",
+  "perception": "../perception/perception.onnx",
+  "navigator": "../../round3/release/navigator.json",
+  "terrain_preview": "bank_only_weights.json"
+}

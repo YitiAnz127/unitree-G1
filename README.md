@@ -1,10 +1,10 @@
 # Unitree G1 开放环境行走仿真
 
-在 MuJoCo 中训练和评估宇树 G1 29 自由度机器人的导航、横坡、凸石和台阶行走。第三轮默认策略在新布局中通过导航 **96/96**、粗糙地面 **49/54**、动力学扰动 **60/60**，零跌倒。首轮 Holosoma FastSAC 与第二轮反馈候选在相同地面分别通过 24/54、48/54。已有三组共 144 个导航回合全部通过。这些结果来自仿真，实机表现待测。
+在 MuJoCo 中训练和评估宇树 G1 29 自由度机器人的导航和室内外行走。**默认使用第四轮控制器。** 在同批 280 个全新仿真回合中，第四轮通过 275 个，第三轮通过 271 个。第四轮导航 128/128、标准地面 67/72、动力学扰动 80/80，有一次台阶跌倒。此前四组 240 个导航回合全部通过。更宽的摩擦、台阶与坡度范围内通过 34/48，仍有 7 次台阶跌倒。实机能力待验证。
 
-[完整默认权重](runs/round3/release) · [训练与评估报告](runs/round3/训练与结果.md) · [可下载数据集](runs/round3/datasets) · [Reward 与 loss 曲线](runs/round3/curves) · [两轮步态对照视频](runs/round3/二三轮横坡台阶.mp4)
+[完整可运行权重](runs/round4/release) · [逐局结果和成对比较](runs/round4/训练与结果.md) · [训练数据与来源](runs/round4/数据与方法.md) · [Reward 和 loss 曲线](runs/round4/curves) · [三、四轮对照录像](runs/round4/三四轮横坡台阶.mp4)
 
-第三轮感知训练包含 600 个场景、364,800 条测距样本，训练 180 个 epoch。本体网络采集 432 个物理回合、54,122 条观测，训练 210 个 epoch。依据历史失败和公开 RPL 教师在新布局中的真实结果，分代挑选困难地形，同时保留随机样本。发布配方包含新本体与感知 ONNX、新导航参数和选模胜出的反馈及制动参数。[数据与开源依据](runs/round3/数据与训练依据.md) · [完整复现步骤](runs/round3/复现.md)
+第四轮用 1,200 个场景、912,000 条扇区观测续训感知网络 280 个 epoch；用 1,008 个实际模拟回合、128,153 条本体观测续训坡角估计器 320 个 epoch。闭环策略在新布局中与公开 RPL 同场采集困难案例，比较了本体反馈、步频调节和稀疏测距预瞄。标准地面中，第四轮与第三轮的平均物理回报分别为 2.913 和 2.601。请使用完整配方，单独的 100→29 ONNX 不包含外部反馈、预瞄和导航。[训练／复现](runs/round4/复现.md) · [感知数据](runs/round4/perception/data) · [本体数据](runs/round4/proprio/data)
 
 ## 快速开始
 
@@ -26,7 +26,7 @@ python replay.py --case curb --seed 843019
 
 | 用途 | 权重或控制器 | 复现入口 |
 | --- | --- | --- |
-| 八类室内外导航 | Holosoma FastSAC，配合通行感知 ONNX | [行走权重](holosoma_baseline/fastsac_g1_29dof.onnx) · [感知权重](runs/vision01/perception.onnx) · [导航评估](evaluate.py) |
+| 首轮导航基线 | Holosoma FastSAC，配合首轮感知 ONNX | [行走权重](holosoma_baseline/fastsac_g1_29dof.onnx) · [感知权重](runs/vision01/perception.onnx) · [导航评估](evaluate.py) |
 | 本体坡度估计与闭环速度控制 | 原生 100 维输入、29 维动作 ONNX，另含步态反馈和制动参数 | [第二轮组合](runs/round2/gated/gait.json) · [物理参数扰动评估](transfer_eval.py) |
 | 双深度行走对照 | Amazon RPL 前后双深度蒸馏学生 | [来源和输入格式](public_round2/README.md) · [开发对照](public_round2/development_comparison.json) |
 | 固定参考动作跟踪 | SuperMimic 第三方复现的 v1.1 权重和配套目标表 | [模型获取与运行](motion_imitation/README.md) |
@@ -40,6 +40,8 @@ python compare_rough.py --candidate runs/round2/gated/gait.json --seed 9721003 -
 ```
 
 ## 实验记录
+
+- 第四轮在同一标准面板中较第三轮多通过两个地面和两个导航回合；公开 RPL 在同批标准台阶 24/24 且零跌倒，适用的传感器配置见报告。[第四轮验证](runs/round4/验证协议.md) · [完整报告](runs/round4/训练与结果.md)
 
 - 首轮默认导航通过 32/32 个留出回合，同一步态的独立盲行地形测试通过 5/12。[首轮训练与验收](首轮训练与验收.md) · [导航明细](runs/holdout/navigation.json) · [盲行地形明细](runs/holdout/rough.json)
 - 第二轮最终地形面板中，本体反馈候选通过 32/36，上一轮默认策略通过 16/36，RPL 通过 24/36。本体反馈候选在同批新导航布局中通过 64/64，在先前 48 个导航布局的回归中通过 46/48。[第二轮协议](runs/round2/验证协议.md) · [完整对照与局限](runs/round2/训练与结果.md) · [横坡及台阶回放](runs/round2/横坡与台阶对照.mp4)

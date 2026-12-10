@@ -26,13 +26,13 @@ def vector(v):
     return " ".join(f"{float(x):.8g}" for x in v)
 
 
-def surface(kind, seed):
+def surface(kind, seed, *, extended=False):
     rng = np.random.default_rng(np.random.SeedSequence((seed, CASES.index(kind))))
     world = ET.Element("worldbody")
     z0 = slope = 0.
     stair_edges, stair_tops = [], []
     geometry = {}
-    friction = float(rng.uniform(.72, .92))
+    friction = float(rng.uniform(.55, 1.00) if extended else rng.uniform(.72, .92))
 
     def geom(name, pos, size, shape="box", **attrs):
         ET.SubElement(world, "geom", name=name, type=shape, pos=vector(pos), size=vector(size),
@@ -45,13 +45,13 @@ def surface(kind, seed):
             for col, y in enumerate(np.linspace(-.74, .74, 10)):
                 rx, ry = rng.uniform(.055,.095,2)
                 rz = float(rng.uniform(.038,.055))
-                h = float(rng.uniform(.010,.038))
+                h = float(rng.uniform(.008,.050) if extended else rng.uniform(.010,.038))
                 geom(f"stone_{row}_{col}", (x+rng.uniform(-.04,.04),y+rng.uniform(-.035,.035), h-rz),
                      (rx,ry,rz), "ellipsoid", euler=vector((0,0,rng.uniform(0, math.pi))))
                 heights.append(h)
         geometry = {"stone_count":len(heights), "protrusion_m":[min(heights),max(heights)]}
     elif kind == "cross_slope":
-        slope = float(rng.choice((-1,1)) * rng.uniform(4,8))
+        slope = float(rng.choice((-1,1)) * (rng.uniform(3,10) if extended else rng.uniform(4,8)))
         angle = math.radians(slope)
         z0, half_thickness = .26, .055
         # Rotate the top face about x and translate its NORMAL to the desired height.
@@ -61,9 +61,9 @@ def surface(kind, seed):
     else:
         edge, z = float(rng.uniform(.62,.74)), 0.
         for j in range(3):
-            rise = float(rng.uniform(.04,.08))
+            rise = float(rng.uniform(.035,.095) if extended else rng.uniform(.04,.08))
             z += rise
-            end = edge + float(rng.uniform(.37,.49)) if j < 2 else 6.
+            end = edge + float(rng.uniform(.30,.55) if extended else rng.uniform(.37,.49)) if j < 2 else 6.
             geom(f"stair_{j}", ((edge+end)/2,0,(z-.01)/2), ((end-edge)/2,.95,(z+.01)/2))
             stair_edges.append(edge)
             stair_tops.append(z)
@@ -80,13 +80,13 @@ def surface(kind, seed):
     return "".join(ET.tostring(g,encoding="unicode") for g in world), z0, support, geometry, friction
 
 
-def run(job, sim_factory=None, *, on_frame=None):
+def run(job, sim_factory=None, *, on_frame=None, extended=False):
     kind, seed, gait = job
     gait = Path(gait).resolve()
     if sim_factory is None:
         from policy_runtime import simulator_type
         sim_factory = simulator_type(gait)
-    xml,z0,support,geometry,friction = surface(kind,seed)
+    xml,z0,support,geometry,friction = surface(kind,seed,extended=extended)
     sim = sim_factory(terrain_xml=xml, policy_path=gait)
     sim.reset(z_offset=z0)
     m, d = sim.model, sim.data

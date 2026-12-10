@@ -1,0 +1,14 @@
+{
+  "format": "g1-range-preview-v1",
+  "parameters": {
+    "rise_speed": -0.40763998948663305,
+    "rise_tracking": 0.43638734204732416,
+    "swing_flexion": 1.0099924985787136,
+    "bank_speed": 0.0,
+    "bank_lateral": 0.0,
+    "bank_yaw": 0.0,
+    "bank_stance_roll": 0.0
+  },
+  "fan_rate_hz": 12.5,
+  "control_rate_hz": 50
+}
